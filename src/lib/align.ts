@@ -45,3 +45,34 @@ export function distributePatches(objects: CanvasObject[], axis: DistributeAxis)
     return { id: o.id, changes: horizontal ? { x: o.x + delta } : { y: o.y + delta } }
   })
 }
+
+/** Row or column, judged by which way the objects' centers are spread out more. */
+export function detectAxis(objects: CanvasObject[]): DistributeAxis {
+  const centers = objects.map((o) => {
+    const b = boundingBox(o)
+    return { x: b.x + b.width / 2, y: b.y + b.height / 2 }
+  })
+  const spread = (values: number[]) => Math.max(...values) - Math.min(...values)
+  return spread(centers.map((c) => c.x)) >= spread(centers.map((c) => c.y)) ? 'horizontal' : 'vertical'
+}
+
+/**
+ * Lines objects up with exactly `gap` between their bounds (rotation included), keeping
+ * their current order along the axis. The first object stays put; the rest follow it.
+ */
+export function spacePatches(objects: CanvasObject[], axis: DistributeAxis, gap: number): GeometryPatch[] {
+  if (objects.length < 2) return []
+  const horizontal = axis === 'horizontal'
+  const items = objects
+    .map((o) => {
+      const b = boundingBox(o)
+      return { o, start: horizontal ? b.x : b.y, size: horizontal ? b.width : b.height }
+    })
+    .sort((a, b) => a.start - b.start)
+  let cursor = items[0].start
+  return items.map(({ o, start, size }) => {
+    const delta = cursor - start
+    cursor += size + gap
+    return { id: o.id, changes: horizontal ? { x: o.x + delta } : { y: o.y + delta } }
+  })
+}

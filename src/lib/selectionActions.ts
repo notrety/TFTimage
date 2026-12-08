@@ -1,6 +1,6 @@
 import { useEditorStore } from '../store/editorStore.ts'
 import type { CanvasObject } from '../types/canvas.ts'
-import { alignPatches, distributePatches, type AlignMode, type DistributeAxis } from './align.ts'
+import { alignPatches, detectAxis, distributePatches, spacePatches, type AlignMode, type DistributeAxis } from './align.ts'
 import { boundingBox, unionRect } from './geometry.ts'
 
 /** Selected objects that can be changed from the canvas (not locked). */
@@ -41,6 +41,18 @@ export function alignSelection(mode: AlignMode) {
   const reference =
     targets.length === 1 ? { x: 0, y: 0, width: artboard.width, height: artboard.height } : unionRect(targets.map(boundingBox))
   updateGeometry(alignPatches(targets, mode, reference))
+}
+
+/**
+ * Spaces the selection with exactly `gap` px between objects, in a row or column
+ * (detected from the layout unless `axis` is given). Returns the axis used.
+ */
+export function autoSpaceSelection(gap: number, axis?: DistributeAxis): DistributeAxis | null {
+  const targets = editableSelection()
+  if (targets.length < 2) return null
+  const used = axis ?? detectAxis(targets)
+  useEditorStore.getState().updateGeometry(spacePatches(targets, used, gap))
+  return used
 }
 
 export function distributeSelection(axis: DistributeAxis) {
