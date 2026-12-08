@@ -9,6 +9,8 @@ export function objectLabel(o: CanvasObject): { name: string; kind?: string } {
     }
     case 'rect':
       return { name: 'Rectangle', kind: 'shape' }
+    case 'tierlist':
+      return { name: 'Tier list', kind: `${o.props.rows.length} rows` }
     default:
       return { name: o.props.asset?.name ?? 'Image', kind: o.props.asset?.kind }
   }

@@ -1,4 +1,4 @@
-import { addRect, addText } from '../lib/addObjects.ts'
+import { addRect, addText, addTierList } from '../lib/addObjects.ts'
 import ArtboardSizeSelect from './ArtboardSizeSelect.tsx'
 import BackgroundPicker from './BackgroundPicker.tsx'
 import ExportButton from './ExportButton.tsx'
@@ -16,8 +16,7 @@ export default function Toolbar() {
       <button type="button" className={btn} onClick={addRect} title="Add a rectangle">
         Shape
       </button>
-      {/* Arrives in Phase 5. */}
-      <button type="button" disabled className={`${btn} cursor-not-allowed opacity-50`}>
+      <button type="button" className={btn} onClick={addTierList} title="Add a tier list (drag icons from the library onto its rows)">
         Tier list
       </button>
       <div className="mx-2 h-6 w-px bg-neutral-700" />

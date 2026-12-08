@@ -3,7 +3,8 @@ import type Konva from 'konva'
 import { Text } from 'react-konva'
 import type { TextObject } from '../types/canvas.ts'
 import { useEditorStore } from '../store/editorStore.ts'
-import { useFontVersion } from '../lib/fonts.ts'
+import { useTextRemeasure } from '../lib/fonts.ts'
+import { WIDTH_ONLY_NAME } from '../lib/nodeSync.ts'
 import { konvaFontStyle } from '../lib/textStyle.ts'
 import { useObjectInteraction } from './useObjectInteraction.ts'
 
@@ -12,18 +13,7 @@ export default function TextNode({ object }: { object: TextObject }) {
   const interaction = useObjectInteraction(object)
   const editing = useEditorStore((s) => s.editingId === object.id)
   const p = object.props
-  const fontVersion = useFontVersion(p.fontFamily, p.bold, p.italic)
-
-  // Konva measures text only when a text attribute changes. When a font finishes loading,
-  // touch fontFamily to force a re-measure with the real face, then redraw.
-  useEffect(() => {
-    const node = ref.current
-    if (!node) return
-    const family = node.fontFamily()
-    node.fontFamily('')
-    node.fontFamily(family)
-    node.getLayer()?.batchDraw()
-  }, [fontVersion])
+  useTextRemeasure(ref, p.fontFamily, p.bold, p.italic)
 
   // Keep the stored height in step with the wrapped text (used by selection and alignment).
   useEffect(() => {
@@ -46,6 +36,7 @@ export default function TextNode({ object }: { object: TextObject }) {
     <Text
       ref={ref}
       {...interaction}
+      name={WIDTH_ONLY_NAME}
       x={object.x}
       y={object.y}
       width={object.width}

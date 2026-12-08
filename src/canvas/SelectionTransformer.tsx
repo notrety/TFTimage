@@ -2,11 +2,12 @@ import { useEffect, useMemo, useRef } from 'react'
 import type Konva from 'konva'
 import { Transformer } from 'react-konva'
 import { useEditorStore } from '../store/editorStore.ts'
-import { bakeTextScale, commitNodes, findNodes } from '../lib/nodeSync.ts'
+import { bakeWidthOnlyScale, commitNodes, findNodes } from '../lib/nodeSync.ts'
+import { isWidthOnly } from '../types/canvas.ts'
 
 const MIN_SIZE = 5
-/** A lone text box only resizes sideways: its height follows the text. */
-const TEXT_ANCHORS = ['middle-left', 'middle-right']
+/** Text boxes and tier lists only resize sideways: their height follows their content. */
+const WIDTH_ANCHORS = ['middle-left', 'middle-right']
 
 export default function SelectionTransformer() {
   const ref = useRef<Konva.Transformer>(null)
@@ -21,8 +22,12 @@ export default function SelectionTransformer() {
       return o && id !== editingId && !o.locked && !o.hidden
     })
   }, [selectedIds, editingId, objects])
-  const onlyText =
-    attachedIds.length > 0 && attachedIds.every((id) => objects.find((o) => o.id === id)?.type === 'text')
+  const onlyWidthOnly =
+    attachedIds.length > 0 &&
+    attachedIds.every((id) => {
+      const o = objects.find((x) => x.id === id)
+      return o !== undefined && isWidthOnly(o)
+    })
 
   // Re-attach whenever the selection or the rendered objects change.
   useEffect(() => {
@@ -40,7 +45,7 @@ export default function SelectionTransformer() {
       // Size the box to the object itself, not its outline: otherwise dragging one side of an
       // outlined text box also nudges the opposite side.
       ignoreStroke
-      enabledAnchors={onlyText ? TEXT_ANCHORS : undefined}
+      enabledAnchors={onlyWidthOnly ? WIDTH_ANCHORS : undefined}
       rotationSnaps={[0, 45, 90, 135, 180, 225, 270, 315]}
       rotationSnapTolerance={4}
       anchorSize={9}
@@ -51,7 +56,7 @@ export default function SelectionTransformer() {
       }
       onTransform={() => {
         const tr = ref.current
-        if (tr) bakeTextScale(tr.nodes())
+        if (tr) bakeWidthOnlyScale(tr.nodes())
       }}
       onTransformEnd={() => {
         const tr = ref.current

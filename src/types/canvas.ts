@@ -98,7 +98,47 @@ export interface RectObject extends BaseObject {
   props: RectProps
 }
 
-export type CanvasObject = ImageObject | ChampionObject | TextObject | RectObject
+/** A library asset placed in a tier list row. */
+export interface TierItem {
+  id: string
+  asset: AssetRef
+  src: string
+  /** Champions only: drives the cost-colored border. */
+  cost?: number
+}
+
+export interface TierRow {
+  id: string
+  label: string
+  color: string
+  items: TierItem[]
+}
+
+export interface TierListProps {
+  rows: TierRow[]
+  /** Icon edge length in artboard pixels. */
+  iconSize: number
+  /** Space between icons and around them inside a row. */
+  gap: number
+  rowBackground: string
+  labelFont: string
+  labelTextColor: string
+  labelWidth: number
+}
+
+/**
+ * Tier list block, moved and resized as one object. `width` drives wrapping; `height`
+ * follows the rows (computed by the layout and kept in sync by TierListNode).
+ */
+export interface TierListObject extends BaseObject {
+  type: 'tierlist'
+  props: TierListProps
+}
+
+export type CanvasObject = ImageObject | ChampionObject | TextObject | RectObject | TierListObject
+
+/** Objects whose resize changes width only; their height follows their content. */
+export const isWidthOnly = (o: CanvasObject) => o.type === 'text' || o.type === 'tierlist'
 
 /** Geometry fields that drag/transform/properties edits are allowed to change. */
 export type Geometry = Pick<BaseObject, 'x' | 'y' | 'width' | 'height' | 'rotation'>

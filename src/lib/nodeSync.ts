@@ -3,15 +3,18 @@ import { useEditorStore, type GeometryPatch } from '../store/editorStore.ts'
 
 export const MIN_TEXT_WIDTH = 20
 
-const isText = (node: Konva.Node) => node.getClassName() === 'Text'
+/** Konva name given to nodes whose resize changes width only (text, tier lists). */
+export const WIDTH_ONLY_NAME = 'width-only'
+
+const isWidthOnly = (node: Konva.Node) => node.hasName(WIDTH_ONLY_NAME)
 
 /**
- * Resizing a text box changes its wrapping width, never its scale (so the font size stays put).
- * Called during a transform so wrapping updates live.
+ * Resizing a width-only node changes its width (text wrapping, tier list icon flow), never
+ * its scale, so font and icon sizes stay put. Called during a transform so it updates live.
  */
-export function bakeTextScale(nodes: Konva.Node[]) {
+export function bakeWidthOnlyScale(nodes: Konva.Node[]) {
   for (const node of nodes) {
-    if (!isText(node)) continue
+    if (!isWidthOnly(node)) continue
     node.setAttrs({ width: Math.max(MIN_TEXT_WIDTH, node.width() * Math.abs(node.scaleX())), scaleX: 1, scaleY: 1 })
   }
 }
@@ -21,12 +24,12 @@ export function bakeTextScale(nodes: Konva.Node[]) {
  * Scale from the Transformer is baked into width/height so stored objects never carry scale.
  */
 export function commitNodes(nodes: Konva.Node[]) {
-  bakeTextScale(nodes)
+  bakeWidthOnlyScale(nodes)
   const patches: GeometryPatch[] = nodes.map((node) => {
     const width = Math.max(1, node.width() * Math.abs(node.scaleX()))
-    // Text height follows its content; setting it would fix the box height.
-    const height = isText(node) ? node.height() : Math.max(1, node.height() * Math.abs(node.scaleY()))
-    node.setAttrs(isText(node) ? { scaleX: 1, scaleY: 1, width } : { scaleX: 1, scaleY: 1, width, height })
+    // A width-only node's height follows its content; setting it would fix the box height.
+    const height = isWidthOnly(node) ? node.height() : Math.max(1, node.height() * Math.abs(node.scaleY()))
+    node.setAttrs(isWidthOnly(node) ? { scaleX: 1, scaleY: 1, width } : { scaleX: 1, scaleY: 1, width, height })
     return {
       id: node.id(),
       changes: { x: node.x(), y: node.y(), width, height, rotation: node.rotation() },

@@ -4,6 +4,7 @@ import { useViewStore } from '../store/viewStore.ts'
 import { useCanvasShortcuts } from '../lib/useCanvasShortcuts.ts'
 import { ASSET_MIME, readAssetPayload } from '../lib/assetDrag.ts'
 import { addAsset } from '../lib/addObjects.ts'
+import { addTierItem, findTierSlotAt } from '../lib/tierListOps.ts'
 import { getStage } from '../lib/stageRef.ts'
 import ZoomControls from './ZoomControls.tsx'
 import TextEditorOverlay from './TextEditorOverlay.tsx'
@@ -35,7 +36,8 @@ export default function CanvasArea() {
     e.dataTransfer.dropEffect = 'copy'
   }
 
-  // Drop a library asset centered under the cursor, in artboard coordinates.
+  // Drop a library asset into the tier list row under the cursor, or else onto the canvas
+  // centered under the cursor (artboard coordinates).
   const onDrop = (e: DragEvent) => {
     const payload = readAssetPayload(e.dataTransfer)
     const stage = getStage()
@@ -43,7 +45,10 @@ export default function CanvasArea() {
     e.preventDefault()
     stage.setPointersPositions(e.nativeEvent)
     const point = stage.getRelativePointerPosition()
-    if (point) addAsset(payload.kind, payload.id, point)
+    if (!point) return
+    const slot = findTierSlotAt(useEditorStore.getState().objects, point.x, point.y)
+    if (slot) addTierItem(slot.tierId, slot.rowIndex, slot.index, payload.kind, payload.id)
+    else addAsset(payload.kind, payload.id, point)
   }
 
   return (

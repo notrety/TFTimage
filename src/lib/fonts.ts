@@ -1,4 +1,5 @@
-import { useEffect, useSyncExternalStore } from 'react'
+import { useEffect, useSyncExternalStore, type RefObject } from 'react'
+import type Konva from 'konva'
 
 /** Fonts offered for text, all self-hosted in public/fonts (see src/fonts.css). */
 export const FONT_OPTIONS = [
@@ -48,6 +49,27 @@ const subscribe = (cb: () => void) => {
 export function useFontVersion(family: string, bold: boolean, italic: boolean) {
   useEffect(() => ensureFont(family, bold, italic), [family, bold, italic])
   return useSyncExternalStore(subscribe, () => version)
+}
+
+/**
+ * Loads a face and re-measures the Konva text under `ref` (the node itself if it's Text, or
+ * all Text inside a group) once it arrives. Konva measures text only when a text attribute
+ * changes, so fontFamily is touched to force a re-measure with the real face.
+ */
+export function useTextRemeasure(ref: RefObject<Konva.Node | null>, family: string, bold: boolean, italic: boolean) {
+  const fontVersion = useFontVersion(family, bold, italic)
+  useEffect(() => {
+    const node = ref.current
+    if (!node) return
+    const texts: Konva.Text[] =
+      node.getClassName() === 'Text' ? [node as Konva.Text] : 'find' in node ? (node as Konva.Container).find<Konva.Text>('Text') : []
+    for (const t of texts) {
+      const f = t.fontFamily()
+      t.fontFamily('')
+      t.fontFamily(f)
+    }
+    node.getLayer()?.batchDraw()
+  }, [ref, fontVersion])
 }
 
 /** Starts loading every offered face up front, so first use and the font menu are ready. */

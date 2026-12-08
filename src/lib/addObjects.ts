@@ -1,7 +1,9 @@
 import { useEditorStore } from '../store/editorStore.ts'
 import { findAsset } from '../data/tftData.ts'
 import type { AssetKind } from '../types/tft.ts'
-import type { CanvasObject } from '../types/canvas.ts'
+import type { CanvasObject, TierListProps } from '../types/canvas.ts'
+import { DEFAULT_TIERS, newRow } from './tierListOps.ts'
+import { layoutTierList } from './tierLayout.ts'
 import { DEFAULT_FONT } from './fonts.ts'
 
 /** Default on-artboard size per asset kind, in artboard pixels. */
@@ -100,5 +102,31 @@ export function addRect() {
     height,
     rotation: 0,
     props: { fill: '#000000', strokeWidth: 0, stroke: '#ffffff', cornerRadius: 24, opacity: 0.6 },
+  })
+}
+
+/** Adds a tier list (rows S-D) centered on the artboard. */
+export function addTierList() {
+  const { artboard, addObject } = useEditorStore.getState()
+  const props: TierListProps = {
+    rows: DEFAULT_TIERS.map(([label, color]) => newRow(label, color)),
+    iconSize: 96,
+    gap: 8,
+    rowBackground: '#1f2430',
+    labelFont: 'Bebas Neue',
+    labelTextColor: '#111111',
+    labelWidth: 140,
+  }
+  const width = Math.min(1400, artboard.width - 80)
+  const height = layoutTierList(props, width).height
+  addObject({
+    id: crypto.randomUUID(),
+    type: 'tierlist',
+    x: (artboard.width - width) / 2,
+    y: Math.max(20, (artboard.height - height) / 2),
+    width,
+    height,
+    rotation: 0,
+    props,
   })
 }

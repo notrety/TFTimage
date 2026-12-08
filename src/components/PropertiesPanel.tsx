@@ -1,11 +1,12 @@
 import { useEditorStore } from '../store/editorStore.ts'
-import type { Geometry } from '../types/canvas.ts'
+import { isWidthOnly, type Geometry } from '../types/canvas.ts'
 import { objectLabel } from '../lib/objectLabel.ts'
 import { deleteSelection } from '../lib/selectionActions.ts'
 import NumberField from './NumberField.tsx'
 import ChampionProperties from './ChampionProperties.tsx'
 import TextProperties from './TextProperties.tsx'
 import RectProperties from './RectProperties.tsx'
+import TierListProperties from './TierListProperties.tsx'
 import ArrangeSection from './ArrangeSection.tsx'
 import AlignSection from './AlignSection.tsx'
 import LayersList from './LayersList.tsx'
@@ -47,8 +48,8 @@ export default function PropertiesPanel() {
             <NumberField label="X" value={single.x} onCommit={(x) => set({ x })} />
             <NumberField label="Y" value={single.y} onCommit={(y) => set({ y })} />
             <NumberField label="W" value={single.width} onCommit={(width) => set({ width: Math.max(1, width) })} />
-            {/* A text box's height follows its text. */}
-            {single.type !== 'text' && (
+            {/* Text boxes and tier lists: height follows the content. */}
+            {!isWidthOnly(single) && (
               <NumberField label="H" value={single.height} onCommit={(height) => set({ height: Math.max(1, height) })} />
             )}
             <NumberField label="R°" value={single.rotation} onCommit={(rotation) => set({ rotation })} />
@@ -56,6 +57,7 @@ export default function PropertiesPanel() {
           {single.type === 'champion' && <ChampionProperties object={single} />}
           {single.type === 'text' && <TextProperties object={single} />}
           {single.type === 'rect' && <RectProperties object={single} />}
+          {single.type === 'tierlist' && <TierListProperties object={single} />}
         </div>
       )}
 
