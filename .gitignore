@@ -3,3 +3,7 @@ dist
 *.local
 .DS_Store
 *.tsbuildinfo
+
+# Local project notes
+CLAUDE.md
+PLAN.md
