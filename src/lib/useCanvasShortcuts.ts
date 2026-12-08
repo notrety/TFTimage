@@ -5,6 +5,7 @@ import { isTypingTarget } from './keyboard.ts'
 import { copySelection, cutSelection, duplicateSelection, paste } from './clipboard.ts'
 import { deleteSelection, nudgeSelection, selectAll } from './selectionActions.ts'
 import { setSnapDisabled } from './dragSnap.ts'
+import { useProjectStore } from '../store/projectStore.ts'
 
 const NUDGE: Record<string, [number, number]> = {
   ArrowLeft: [-1, 0],
@@ -23,6 +24,12 @@ export function useCanvasShortcuts() {
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Alt') setSnapDisabled(true)
+      // Ctrl/Cmd+S saves now (instead of the browser's "save page"), even while typing.
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 's') {
+        e.preventDefault()
+        useProjectStore.getState().saveNow()
+        return
+      }
       if (isTypingTarget(e.target)) return
       const editor = useEditorStore.getState()
       const mod = e.ctrlKey || e.metaKey

@@ -51,9 +51,17 @@ interface EditorState extends Doc {
   pressObject: (id: string, shift: boolean) => void
   undo: () => void
   redo: () => void
+  /** Replaces the whole document (opening a project): clears selection and history. */
+  loadDoc: (doc: Doc) => void
 }
 
 export const MAX_HISTORY = 100
+
+/** A blank document: default artboard, no objects. */
+export const emptyDoc = (): Doc => ({
+  artboard: { width: DEFAULT_PRESET.width, height: DEFAULT_PRESET.height, background: DEFAULT_BACKGROUND },
+  objects: [],
+})
 const COALESCE_MS = 1000
 
 // Coalescing bookkeeping lives outside the state: it never needs to render anything.
@@ -98,8 +106,7 @@ function restore(s: EditorState, doc: Doc): Partial<EditorState> {
 }
 
 export const useEditorStore = create<EditorState>()((set, get) => ({
-  artboard: { width: DEFAULT_PRESET.width, height: DEFAULT_PRESET.height, background: DEFAULT_BACKGROUND },
-  objects: [],
+  ...emptyDoc(),
   selectedIds: [],
   editingId: null,
   past: [],
@@ -170,4 +177,9 @@ export const useEditorStore = create<EditorState>()((set, get) => ({
       if (!next) return {}
       return { ...restore(s, next), past: [...s.past, { objects: s.objects, artboard: s.artboard }], future: s.future.slice(1) }
     }),
+
+  loadDoc: (doc) => {
+    lastCoalesceKey = null
+    set({ ...doc, selectedIds: [], editingId: null, past: [], future: [] })
+  },
 }))

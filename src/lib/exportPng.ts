@@ -1,5 +1,6 @@
 import { useEditorStore } from '../store/editorStore.ts'
 import { getStage, UI_LAYER_NAME } from './stageRef.ts'
+import { downloadBlob } from './download.ts'
 
 const EXPORT_PIXEL_RATIO = 2
 
@@ -42,13 +43,5 @@ export async function exportPng() {
     stage.batchDraw()
   }
 
-  const blob = await blobPromise
-  const url = URL.createObjectURL(blob)
-  const a = document.createElement('a')
-  a.href = url
-  a.download = exportFilename()
-  document.body.appendChild(a)
-  a.click()
-  a.remove()
-  setTimeout(() => URL.revokeObjectURL(url), 1000)
+  downloadBlob(await blobPromise, exportFilename())
 }
