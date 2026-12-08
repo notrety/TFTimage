@@ -2,11 +2,12 @@ interface Props {
   label: string
   value: number
   onCommit: (value: number) => void
+  step?: number
 }
 
 /** Number input that commits on Enter or blur. Remounts (via key) when the value changes elsewhere. */
-export default function NumberField({ label, value, onCommit }: Props) {
-  const rounded = Math.round(value * 10) / 10
+export default function NumberField({ label, value, onCommit, step }: Props) {
+  const rounded = Math.round(value * 100) / 100
 
   const commit = (input: HTMLInputElement) => {
     const next = Number(input.value)
@@ -19,10 +20,11 @@ export default function NumberField({ label, value, onCommit }: Props) {
 
   return (
     <label className="flex items-center gap-2 text-xs text-neutral-400">
-      <span className="w-6">{label}</span>
+      <span className="min-w-6 shrink-0">{label}</span>
       <input
         key={rounded}
         type="number"
+        step={step ?? 'any'}
         defaultValue={rounded}
         onBlur={(e) => commit(e.currentTarget)}
         onKeyDown={(e) => {

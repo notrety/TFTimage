@@ -3,7 +3,7 @@ import { useEditorStore } from '../store/editorStore.ts'
 import { useViewStore } from '../store/viewStore.ts'
 import { isTypingTarget } from './keyboard.ts'
 
-/** Global keyboard shortcuts for the canvas: space-to-pan, delete, escape. */
+/** Global keyboard shortcuts for the canvas: space-to-pan, delete, escape, enter-to-edit text. */
 export function useCanvasShortcuts() {
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
@@ -21,6 +21,13 @@ export function useCanvasShortcuts() {
         }
       } else if (e.key === 'Escape') {
         editor.setSelection([])
+      } else if (e.key === 'Enter' && editor.selectedIds.length === 1) {
+        // Enter edits a selected text box, like double-clicking it.
+        const selected = editor.objects.find((o) => o.id === editor.selectedIds[0])
+        if (selected?.type === 'text') {
+          e.preventDefault()
+          editor.setEditingId(selected.id)
+        }
       }
     }
     const onKeyUp = (e: KeyboardEvent) => {

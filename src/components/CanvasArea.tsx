@@ -6,9 +6,15 @@ import { ASSET_MIME, readAssetPayload } from '../lib/assetDrag.ts'
 import { addAsset } from '../lib/addObjects.ts'
 import { getStage } from '../lib/stageRef.ts'
 import ZoomControls from './ZoomControls.tsx'
+import TextEditorOverlay from './TextEditorOverlay.tsx'
+import { useEditorStore } from '../store/editorStore.ts'
 
 export default function CanvasArea() {
   const containerRef = useRef<HTMLDivElement>(null)
+  const editingText = useEditorStore((s) => {
+    const o = s.objects.find((x) => x.id === s.editingId)
+    return o?.type === 'text' ? o : null
+  })
   useCanvasShortcuts()
 
   // The stage always fills this area; zoom/pan happen inside it.
@@ -45,6 +51,7 @@ export default function CanvasArea() {
       <div ref={containerRef} className="absolute inset-0">
         <EditorStage />
       </div>
+      {editingText && <TextEditorOverlay key={editingText.id} object={editingText} />}
       <ZoomControls />
     </main>
   )

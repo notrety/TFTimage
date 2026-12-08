@@ -19,6 +19,8 @@ export function exportFilename(date = new Date()) {
 export async function exportPng() {
   const stage = getStage()
   if (!stage) return
+  // Text must be drawn with its real fonts, not a fallback.
+  await document.fonts.ready
   const { width, height } = useEditorStore.getState().artboard
 
   const uiLayers = stage.find('.' + UI_LAYER_NAME)

@@ -2,6 +2,7 @@ import { useEditorStore } from '../store/editorStore.ts'
 import { findAsset } from '../data/tftData.ts'
 import type { AssetKind } from '../types/tft.ts'
 import type { CanvasObject } from '../types/canvas.ts'
+import { DEFAULT_FONT } from './fonts.ts'
 
 /** Default on-artboard size per asset kind, in artboard pixels. */
 const DEFAULT_SIZE: Record<AssetKind, number> = {
@@ -43,4 +44,44 @@ export function addAsset(kind: AssetKind, id: string, at?: { x: number; y: numbe
         }
       : { ...base, type: 'image', props: { src: asset.icon, asset: ref } }
   addObject(object)
+}
+
+const DEFAULT_TEXT_WIDTH = 800
+
+/** Adds a text box at the artboard center, selects it and starts editing it. */
+export function addText() {
+  const { artboard, addObject, setEditingId } = useEditorStore.getState()
+  const fontSize = 72
+  const lineHeight = 1.2
+  const height = fontSize * lineHeight // corrected by TextNode once measured
+  const id = crypto.randomUUID()
+  addObject({
+    id,
+    type: 'text',
+    x: (artboard.width - DEFAULT_TEXT_WIDTH) / 2,
+    y: (artboard.height - height) / 2,
+    width: DEFAULT_TEXT_WIDTH,
+    height,
+    rotation: 0,
+    props: {
+      text: 'Your text',
+      fontFamily: DEFAULT_FONT,
+      fontSize,
+      fill: '#ffffff',
+      bold: true,
+      italic: false,
+      align: 'center',
+      lineHeight,
+      // White with a dark outline reads on light, dark and busy backgrounds.
+      outlineWidth: 4,
+      outlineColor: '#111111',
+      shadowEnabled: false,
+      shadowColor: '#000000',
+      shadowBlur: 12,
+      shadowOffsetX: 4,
+      shadowOffsetY: 4,
+      shadowOpacity: 0.6,
+    },
+  })
+  setEditingId(id)
 }

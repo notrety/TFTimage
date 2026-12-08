@@ -45,7 +45,40 @@ export interface ChampionObject extends BaseObject {
   props: ChampionProps
 }
 
-export type CanvasObject = ImageObject | ChampionObject
+export type TextAlign = 'left' | 'center' | 'right'
+
+export interface TextProps {
+  text: string
+  fontFamily: string
+  fontSize: number
+  fill: string
+  bold: boolean
+  italic: boolean
+  align: TextAlign
+  /** Multiple of the font size. */
+  lineHeight: number
+  /** Visible outline thickness in artboard pixels; 0 = no outline. */
+  outlineWidth: number
+  outlineColor: string
+  shadowEnabled: boolean
+  shadowColor: string
+  shadowBlur: number
+  shadowOffsetX: number
+  shadowOffsetY: number
+  /** 0-1. */
+  shadowOpacity: number
+}
+
+/**
+ * Text box. `width` is the wrapping width; `height` follows the text and is kept in sync
+ * by TextNode (it's stored only so selection and alignment can use it).
+ */
+export interface TextObject extends BaseObject {
+  type: 'text'
+  props: TextProps
+}
+
+export type CanvasObject = ImageObject | ChampionObject | TextObject
 
 /** Geometry fields that drag/transform/properties edits are allowed to change. */
 export type Geometry = Pick<BaseObject, 'x' | 'y' | 'width' | 'height' | 'rotation'>

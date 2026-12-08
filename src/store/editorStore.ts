@@ -11,6 +11,8 @@ interface EditorState {
   artboard: Artboard
   objects: CanvasObject[]
   selectedIds: string[]
+  /** Text object currently being edited inline, if any. */
+  editingId: string | null
 
   setArtboardSize: (width: number, height: number) => void
   setBackground: (color: string) => void
@@ -21,6 +23,7 @@ interface EditorState {
   updateObject: (id: string, updater: (object: CanvasObject) => CanvasObject) => void
   removeObjects: (ids: string[]) => void
   setSelection: (ids: string[]) => void
+  setEditingId: (id: string | null) => void
   /** Click/press selection: shift toggles, a plain press on an unselected object selects only it. */
   pressObject: (id: string, shift: boolean) => void
 }
@@ -29,6 +32,7 @@ export const useEditorStore = create<EditorState>()((set) => ({
   artboard: { width: DEFAULT_PRESET.width, height: DEFAULT_PRESET.height, background: DEFAULT_BACKGROUND },
   objects: [],
   selectedIds: [],
+  editingId: null,
 
   setArtboardSize: (width, height) => set((s) => ({ artboard: { ...s.artboard, width, height } })),
   setBackground: (background) => set((s) => ({ artboard: { ...s.artboard, background } })),
@@ -55,10 +59,12 @@ export const useEditorStore = create<EditorState>()((set) => ({
       return {
         objects: s.objects.filter((o) => !remove.has(o.id)),
         selectedIds: s.selectedIds.filter((id) => !remove.has(id)),
+        editingId: s.editingId && remove.has(s.editingId) ? null : s.editingId,
       }
     }),
 
   setSelection: (selectedIds) => set({ selectedIds }),
+  setEditingId: (editingId) => set({ editingId }),
 
   pressObject: (id, shift) =>
     set((s) => {

@@ -1,6 +1,7 @@
 import type { CanvasObject } from '../types/canvas.ts'
 import ImageNode from './ImageNode.tsx'
 import ChampionNode from './ChampionNode.tsx'
+import TextNode from './TextNode.tsx'
 
 /** Renders a canvas object from its plain data. One branch per object type. */
 export default function ObjectNode({ object }: { object: CanvasObject }) {
@@ -9,5 +10,7 @@ export default function ObjectNode({ object }: { object: CanvasObject }) {
       return <ImageNode object={object} />
     case 'champion':
       return <ChampionNode object={object} />
+    case 'text':
+      return <TextNode object={object} />
   }
 }
