@@ -1,0 +1,66 @@
+import { create } from 'zustand'
+import type { Artboard, CanvasObject, Geometry } from '../types/canvas.ts'
+import { DEFAULT_BACKGROUND, DEFAULT_PRESET } from '../lib/artboard.ts'
+
+export interface GeometryPatch {
+  id: string
+  changes: Partial<Geometry>
+}
+
+interface EditorState {
+  artboard: Artboard
+  objects: CanvasObject[]
+  selectedIds: string[]
+
+  setArtboardSize: (width: number, height: number) => void
+  setBackground: (color: string) => void
+  /** Adds the object on top of the stack and selects it. */
+  addObject: (object: CanvasObject) => void
+  updateGeometry: (patches: GeometryPatch[]) => void
+  removeObjects: (ids: string[]) => void
+  setSelection: (ids: string[]) => void
+  /** Click/press selection: shift toggles, a plain press on an unselected object selects only it. */
+  pressObject: (id: string, shift: boolean) => void
+}
+
+export const useEditorStore = create<EditorState>()((set) => ({
+  artboard: { width: DEFAULT_PRESET.width, height: DEFAULT_PRESET.height, background: DEFAULT_BACKGROUND },
+  objects: [],
+  selectedIds: [],
+
+  setArtboardSize: (width, height) => set((s) => ({ artboard: { ...s.artboard, width, height } })),
+  setBackground: (background) => set((s) => ({ artboard: { ...s.artboard, background } })),
+
+  addObject: (object) => set((s) => ({ objects: [...s.objects, object], selectedIds: [object.id] })),
+
+  updateGeometry: (patches) =>
+    set((s) => {
+      const byId = new Map(patches.map((p) => [p.id, p.changes]))
+      return {
+        objects: s.objects.map((o) => {
+          const changes = byId.get(o.id)
+          return changes ? { ...o, ...changes } : o
+        }),
+      }
+    }),
+
+  removeObjects: (ids) =>
+    set((s) => {
+      const remove = new Set(ids)
+      return {
+        objects: s.objects.filter((o) => !remove.has(o.id)),
+        selectedIds: s.selectedIds.filter((id) => !remove.has(id)),
+      }
+    }),
+
+  setSelection: (selectedIds) => set({ selectedIds }),
+
+  pressObject: (id, shift) =>
+    set((s) => {
+      const selected = s.selectedIds.includes(id)
+      if (shift) {
+        return { selectedIds: selected ? s.selectedIds.filter((x) => x !== id) : [...s.selectedIds, id] }
+      }
+      return selected ? {} : { selectedIds: [id] }
+    }),
+}))

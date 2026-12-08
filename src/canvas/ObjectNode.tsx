@@ -1,0 +1,10 @@
+import type { CanvasObject } from '../types/canvas.ts'
+import ImageNode from './ImageNode.tsx'
+
+/** Renders a canvas object from its plain data. One branch per object type. */
+export default function ObjectNode({ object }: { object: CanvasObject }) {
+  switch (object.type) {
+    case 'image':
+      return <ImageNode object={object} />
+  }
+}
