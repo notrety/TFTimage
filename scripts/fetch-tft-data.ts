@@ -18,13 +18,28 @@
  *   and `image.icon` (128x128 square; `image.full` is a 256x152 splash). Champions don't list
  *   their traits and items have no category, so items are categorized from their ids/names.
  * - Images: /cdn/{version}/img/{image.group}/{file}. They are plain PNGs, not sprite sheets.
+ * - Augments have no tier field: the tier is read from the icon's colors (scripts/lib/augmentTier.ts).
+ * - Items have no "support" tag: support item names come from Community Dragon's item tags
+ *   (with a built-in fallback list if that download fails).
  */
 import fs from 'node:fs/promises'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { decodePng } from './lib/png.ts'
+import { classifyAugmentTier, type AugmentTier } from './lib/augmentTier.ts'
 
 const DDRAGON = 'https://ddragon.leagueoflegends.com'
 const VERSIONS_URL = `${DDRAGON}/api/versions.json`
+/** Only used for item tags (support items); everything else comes from Data Dragon. */
+const CDRAGON_ITEMS_URL = 'https://raw.communitydragon.org/latest/cdragon/tft/en_us.json'
+/** Community Dragon's tag on support items (Chalice, Zeke's Herald...), checked against its data. */
+const CDRAGON_SUPPORT_TAG = '{27557a09}'
+/** Used if Community Dragon can't be reached. */
+const FALLBACK_SUPPORT_ITEMS = [
+  'Aegis of the Legion', "Banshee's Veil", 'Chalice of Power', "Knight's Vow", 'Locket of the Iron Solari',
+  'Moonstone Renewer', 'Needlessly Big Gem', 'Obsidian Cleaver', "Randuin's Omen", 'Shroud of Stillness',
+  'The Eternal Flame', 'Virtue of the Martyr', "Zeke's Herald", 'Zephyr', "Zz'Rot Portal",
+]
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const ICON_DIR = path.join(ROOT, 'public', 'assets', 'tft')
@@ -59,11 +74,12 @@ interface RawFile<T> {
 // ---------- Output shapes (mirrored in src/types/tft.ts) ----------
 
 type Category = 'champions' | 'items' | 'augments' | 'traits'
-type ItemCategory = 'component' | 'completed' | 'radiant' | 'emblem' | 'artifact' | 'special'
+type ItemCategory = 'component' | 'completed' | 'support' | 'radiant' | 'emblem' | 'artifact' | 'special'
 
 interface OutChampion { id: string; name: string; cost: number; icon: string }
 interface OutItem { id: string; name: string; category: ItemCategory; icon: string }
 interface OutAsset { id: string; name: string; icon: string }
+interface OutAugment extends OutAsset { tier?: AugmentTier }
 
 interface Pending {
   category: Category
@@ -149,11 +165,13 @@ function detectSet(champions: RawChampion[]) {
 /** Generic mode items that aren't useful in graphics. Set-numbered items are kept as 'special'. */
 const NOISE_ITEM = /Consumable|LuckyItemChest|MasterworkUpgrade|Reforger|Salvager/i
 
-function itemCategory(item: RawEntry, setNumber: number): ItemCategory | null {
+function itemCategory(item: RawEntry, setNumber: number, supportNames: ReadonlySet<string>): ItemCategory | null {
   const { id, name } = item
   const setSpecific = new RegExp(`\\D${setNumber}(?:_|$)`).test(id)
   if (/Component_/.test(id)) return 'component'
-  if (/Emblem$/.test(name) || /_Emblem/.test(id)) return 'emblem'
+  // Tactician's Cape/Crown/Shield add team size, like emblems add traits: grouped with them.
+  if (/Emblem$/.test(name) || /_Emblem/.test(id) || /Tactician/i.test(id)) return 'emblem'
+  if (supportNames.has(normalizeName(name))) return 'support'
   if (/Artifact_/.test(id)) return 'artifact'
   if (/Radiant/i.test(id) && !/LuckyItemChest/i.test(id)) return 'radiant'
   if (setSpecific) return 'special' // set mechanics: quest items, scrolls, charms...
@@ -162,6 +180,29 @@ function itemCategory(item: RawEntry, setNumber: number): ItemCategory | null {
 }
 
 const byName = (a: { name: string }, b: { name: string }) => a.name.localeCompare(b.name)
+
+const normalizeName = (name: string) => name.toLowerCase().replace(/[^a-z0-9]/g, '')
+
+/** Names of support items, from Community Dragon's item tags (fallback: a built-in list). */
+async function fetchSupportItemNames(): Promise<Set<string>> {
+  const fallback = new Set(FALLBACK_SUPPORT_ITEMS.map(normalizeName))
+  try {
+    const data = await fetchJson<{ items: { name: string | null; tags: string[] | null }[] }>(CDRAGON_ITEMS_URL)
+    const names = data.items
+      .filter((i) => i.name && i.tags?.includes(CDRAGON_SUPPORT_TAG))
+      .map((i) => normalizeName(i.name!))
+    if (names.length) return new Set([...names, ...fallback])
+  } catch (err) {
+    console.warn(`Could not load support item tags from Community Dragon, using the built-in list: ${err instanceof Error ? err.message : err}`)
+  }
+  return fallback
+}
+
+/** Reads a downloaded augment icon and classifies its tier from the glyph colors. */
+async function augmentTierFromFile(file: string): Promise<AugmentTier | null> {
+  const png = decodePng(await fs.readFile(file))
+  return png ? classifyAugmentTier(png) : null
+}
 
 /** Keeps one entry per name, preferring ids from the current set. */
 function dedupeByName<T extends RawEntry>(entries: T[], setNumber: number) {
@@ -186,11 +227,12 @@ async function main() {
     `${DDRAGON}/cdn/${version}/img/${image.group}/${encodeURIComponent(file)}`
 
   console.log(`Data Dragon ${version}`)
-  const [champFile, itemFile, augFile, traitFile] = await Promise.all([
+  const [champFile, itemFile, augFile, traitFile, supportNames] = await Promise.all([
     fetchJson<RawFile<RawChampion>>(dataUrl('tft-champion')),
     fetchJson<RawFile<RawEntry>>(dataUrl('tft-item')),
     fetchJson<RawFile<RawEntry>>(dataUrl('tft-augments')),
     fetchJson<RawFile<RawEntry>>(dataUrl('tft-trait')),
+    fetchSupportItemNames(),
   ])
 
   const championsRaw = Object.values(champFile.data).filter((c) => isCleanName(c.name) && (c.image.icon || c.image.full))
@@ -200,7 +242,7 @@ async function main() {
 
   const itemsRaw = Object.values(itemFile.data).filter((i) => isCleanName(i.name))
   const items = dedupeByName(itemsRaw, setNumber)
-    .map((i) => ({ raw: i, category: itemCategory(i, setNumber) }))
+    .map((i) => ({ raw: i, category: itemCategory(i, setNumber, supportNames) }))
     .filter((i): i is { raw: RawEntry; category: ItemCategory } => i.category !== null)
   const augments = dedupeByName(Object.values(augFile.data).filter((a) => isCleanName(a.name)), setNumber)
   const traits = dedupeByName(Object.values(traitFile.data).filter((t) => isCleanName(t.name)), setNumber)
@@ -260,13 +302,22 @@ async function main() {
       .filter((p) => p.category === category && results.has(p))
       .map((p) => ({ ...p.entry, icon: results.get(p)! }) as T)
 
+  // Augment tiers come from the icons (Data Dragon has no tier field).
+  const unclassified: string[] = []
+  const augmentsOut: OutAugment[] = []
+  for (const a of finished<OutAsset>('augments')) {
+    const tier = await augmentTierFromFile(path.join(ROOT, 'public', a.icon))
+    if (!tier) unclassified.push(a.name)
+    augmentsOut.push(tier ? { ...a, tier } : a)
+  }
+
   const output = {
     set: setNumber,
     patch,
     version,
     champions: finished<OutChampion>('champions').sort((a, b) => a.cost - b.cost || byName(a, b)),
     items: finished<OutItem>('items').sort(byName),
-    augments: finished<OutAsset>('augments').sort(byName),
+    augments: augmentsOut.sort(byName),
     traits: finished<OutAsset>('traits').sort(byName),
   }
   if (failed.length === 0) await fs.writeFile(STAMP_FILE, `${source}\n`)
@@ -292,10 +343,13 @@ async function main() {
   console.log(`\nSet ${output.set}, patch ${output.patch} (Data Dragon ${version})`)
   console.log(`  champions: ${output.champions.length}`)
   console.log(`  items:     ${output.items.length}  ${JSON.stringify(itemCounts)}`)
-  console.log(`  augments:  ${output.augments.length}`)
+  const tierCounts = output.augments.reduce<Record<string, number>>((m, a) => ((m[a.tier ?? 'unknown'] = (m[a.tier ?? 'unknown'] ?? 0) + 1), m), {})
+  console.log(`  augments:  ${output.augments.length}  ${JSON.stringify(tierCounts)}`)
   console.log(`  traits:    ${output.traits.length}`)
+  console.log(`Support items: ${output.items.filter((i) => i.category === 'support').map((i) => i.name).join(', ') || 'none'}`)
   console.log(`Icons: ${downloaded} downloaded, ${skipped} already present, ${removed} stale removed, ${failed.length} failed`)
   if (failed.length) console.log('Failed icons:\n  ' + failed.join('\n  '))
+  if (unclassified.length) console.log(`Augments without a tier (icon couldn't be read): ${unclassified.join(', ')}`)
   console.log(`Wrote ${path.relative(ROOT, OUT_FILE)}`)
 }
 

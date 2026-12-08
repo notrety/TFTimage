@@ -7,7 +7,7 @@ export interface TftChampion {
   icon: string
 }
 
-export type ItemCategory = 'component' | 'completed' | 'radiant' | 'emblem' | 'artifact' | 'special'
+export type ItemCategory = 'component' | 'completed' | 'support' | 'radiant' | 'emblem' | 'artifact' | 'special'
 
 export interface TftItem {
   id: string
@@ -16,10 +16,14 @@ export interface TftItem {
   icon: string
 }
 
+export type AugmentTier = 'silver' | 'gold' | 'prismatic'
+
 export interface TftAugment {
   id: string
   name: string
   icon: string
+  /** Read from the icon's colors by the fetch script; missing if it couldn't be read. */
+  tier?: AugmentTier
 }
 
 export interface TftTrait {

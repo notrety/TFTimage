@@ -1,3 +1,5 @@
+import type { AugmentTier } from '../types/tft.ts'
+
 /** Champion border colors by cost (1 gray, 2 green, 3 blue, 4 purple, 5 gold). */
 export const COST_COLORS: Record<number, string> = {
   1: '#8a8f98',
@@ -30,21 +32,37 @@ export const isPrismatic = (cost: number) => cost > 5
 
 export const costColor = (cost: number) => COST_COLORS[cost] ?? COST_COLORS[1]
 
-/** CSS paint for a cost: a solid color, or the prismatic gradient (top-right to bottom-left). */
+/** The prismatic gradient as CSS (top-right to bottom-left, like the in-game icons). */
+export const PRISMATIC_CSS = `linear-gradient(to bottom left, ${PRISMATIC_STOPS.map(([at, c]) => `${c} ${at * 100}%`).join(', ')})`
+
+/** CSS paint for a cost: a solid color, or the prismatic gradient. */
 export function costCss(cost: number) {
-  if (!isPrismatic(cost)) return costColor(cost)
-  return `linear-gradient(to bottom left, ${PRISMATIC_STOPS.map(([at, c]) => `${c} ${at * 100}%`).join(', ')})`
+  return isPrismatic(cost) ? PRISMATIC_CSS : costColor(cost)
+}
+
+export const AUGMENT_TIERS: { tier: AugmentTier; label: string }[] = [
+  { tier: 'silver', label: 'Silver' },
+  { tier: 'gold', label: 'Gold' },
+  { tier: 'prismatic', label: 'Prismatic' },
+]
+
+/** Augment tier colors: silver and gold from the in-game glyphs, prismatic gradient. */
+export const AUGMENT_TIER_CSS: Record<AugmentTier, string> = {
+  silver: '#aebdc9',
+  gold: '#e6b440',
+  prismatic: PRISMATIC_CSS,
 }
 
 /**
- * CSS `background` that draws a cost-colored border (works with gradients and border-radius).
- * Use with a transparent border: `border: 2px solid transparent`.
+ * CSS `background` that draws a border in `paint` (a color or a gradient), working with
+ * border-radius. Use with a transparent border: `border: 2px solid transparent`.
  */
-export function costBorderBackground(cost: number, inner: string) {
-  const paint = costCss(cost)
+export function paintBorderBackground(paint: string, inner: string) {
   const outer = paint.startsWith('linear-gradient') ? paint : `linear-gradient(${paint}, ${paint})`
   return `linear-gradient(${inner}, ${inner}) padding-box, ${outer} border-box`
 }
+
+export const costBorderBackground = (cost: number, inner: string) => paintBorderBackground(costCss(cost), inner)
 
 /** Konva stroke attributes for a cost border on a `width` x `height` box. */
 export function costStrokeProps(cost: number, width: number, height: number) {
