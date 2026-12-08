@@ -10,7 +10,7 @@ const ROUND_RATIO = 0.18
 /** Champion icon with an optional cost-colored (or prismatic) border, rounded corners and star level. */
 export default function ChampionNode({ object }: { object: ChampionObject }) {
   const image = useImage(object.props.src)
-  const interaction = useObjectInteraction(object.id)
+  const interaction = useObjectInteraction(object)
   const { width, height } = object
   const { borderWidth, rounded, stars, cost } = object.props
   const radius = rounded ? Math.min(width, height) * ROUND_RATIO : 0

@@ -25,7 +25,9 @@ export default function TextProperties({ object }: { object: TextObject }) {
   const p = object.props
 
   const set = (changes: Partial<TextProps>) =>
-    updateObject(object.id, (o) => (o.type === 'text' ? { ...o, props: { ...o.props, ...changes } } : o))
+    updateObject(object.id, (o) => (o.type === 'text' ? { ...o, props: { ...o.props, ...changes } } : o), {
+      coalesce: `text:${object.id}:${Object.keys(changes).join()}`,
+    })
 
   return (
     <>

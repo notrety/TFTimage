@@ -7,6 +7,8 @@ import { registerStage, UI_LAYER_NAME } from '../lib/stageRef.ts'
 import { boundingBox, rectFromPoints, rectsIntersect, type Rect as Box } from '../lib/geometry.ts'
 import ObjectNode from './ObjectNode.tsx'
 import SelectionTransformer from './SelectionTransformer.tsx'
+import SnapGuides from './SnapGuides.tsx'
+import { isPickable } from '../lib/selectionActions.ts'
 
 const ARTBOARD_BG_NAME = 'artboard-bg'
 const WHEEL_ZOOM_SPEED = 0.002
@@ -71,7 +73,7 @@ export default function EditorStage() {
         const minSize = 3 / useViewStore.getState().zoom
         if (box.width < minSize && box.height < minSize) return
         const { objects: all, setSelection } = useEditorStore.getState()
-        const hits = all.filter((o) => rectsIntersect(box, boundingBox(o))).map((o) => o.id)
+        const hits = all.filter((o) => isPickable(o) && rectsIntersect(box, boundingBox(o))).map((o) => o.id)
         setSelection([...new Set([...baseSelection, ...hits])])
       },
     )
@@ -149,6 +151,7 @@ export default function EditorStage() {
         </Group>
       </Layer>
       <Layer name={UI_LAYER_NAME}>
+        <SnapGuides />
         <SelectionTransformer />
         {selectionBox && (
           <Rect

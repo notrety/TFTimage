@@ -85,3 +85,20 @@ export function addText() {
   })
   setEditingId(id)
 }
+
+/** Adds a translucent dark panel (handy behind text) at the artboard center. */
+export function addRect() {
+  const { artboard, addObject } = useEditorStore.getState()
+  const width = 600
+  const height = 300
+  addObject({
+    id: crypto.randomUUID(),
+    type: 'rect',
+    x: (artboard.width - width) / 2,
+    y: (artboard.height - height) / 2,
+    width,
+    height,
+    rotation: 0,
+    props: { fill: '#000000', strokeWidth: 0, stroke: '#ffffff', cornerRadius: 24, opacity: 0.6 },
+  })
+}

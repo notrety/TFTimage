@@ -33,3 +33,12 @@ export function rectsIntersect(a: Rect, b: Rect): boolean {
 export function rectFromPoints(ax: number, ay: number, bx: number, by: number): Rect {
   return { x: Math.min(ax, bx), y: Math.min(ay, by), width: Math.abs(bx - ax), height: Math.abs(by - ay) }
 }
+
+/** Smallest rect containing all the given rects. */
+export function unionRect(rects: Rect[]): Rect {
+  const minX = Math.min(...rects.map((r) => r.x))
+  const minY = Math.min(...rects.map((r) => r.y))
+  const maxX = Math.max(...rects.map((r) => r.x + r.width))
+  const maxY = Math.max(...rects.map((r) => r.y + r.height))
+  return { x: minX, y: minY, width: maxX - minX, height: maxY - minY }
+}

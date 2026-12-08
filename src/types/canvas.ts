@@ -9,6 +9,10 @@ export interface BaseObject {
   height: number
   /** Degrees, rotating around the object's top-left corner (Konva's default origin). */
   rotation: number
+  /** Locked objects can't be selected on the canvas, moved or deleted. */
+  locked?: boolean
+  /** Hidden objects aren't drawn on the canvas or in exports. */
+  hidden?: boolean
 }
 
 /** Which library asset an object came from. */
@@ -78,7 +82,23 @@ export interface TextObject extends BaseObject {
   props: TextProps
 }
 
-export type CanvasObject = ImageObject | ChampionObject | TextObject
+export interface RectProps {
+  fill: string
+  /** 0 = no stroke. */
+  strokeWidth: number
+  stroke: string
+  cornerRadius: number
+  /** 0-1. */
+  opacity: number
+}
+
+/** Rectangle, e.g. a translucent panel behind text. */
+export interface RectObject extends BaseObject {
+  type: 'rect'
+  props: RectProps
+}
+
+export type CanvasObject = ImageObject | ChampionObject | TextObject | RectObject
 
 /** Geometry fields that drag/transform/properties edits are allowed to change. */
 export type Geometry = Pick<BaseObject, 'x' | 'y' | 'width' | 'height' | 'rotation'>

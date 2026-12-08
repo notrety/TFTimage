@@ -13,8 +13,14 @@ export default function SelectionTransformer() {
   const selectedIds = useEditorStore((s) => s.selectedIds)
   const objects = useEditorStore((s) => s.objects)
   const editingId = useEditorStore((s) => s.editingId)
-  // Handles are hidden while a text box is edited inline.
-  const attachedIds = useMemo(() => selectedIds.filter((id) => id !== editingId), [selectedIds, editingId])
+  // No handles on a text box being edited inline, or on locked/hidden objects.
+  const attachedIds = useMemo(() => {
+    const byId = new Map(objects.map((o) => [o.id, o]))
+    return selectedIds.filter((id) => {
+      const o = byId.get(id)
+      return o && id !== editingId && !o.locked && !o.hidden
+    })
+  }, [selectedIds, editingId, objects])
   const onlyText =
     attachedIds.length > 0 && attachedIds.every((id) => objects.find((o) => o.id === id)?.type === 'text')
 

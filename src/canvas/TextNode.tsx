@@ -9,7 +9,7 @@ import { useObjectInteraction } from './useObjectInteraction.ts'
 
 export default function TextNode({ object }: { object: TextObject }) {
   const ref = useRef<Konva.Text>(null)
-  const interaction = useObjectInteraction(object.id)
+  const interaction = useObjectInteraction(object)
   const editing = useEditorStore((s) => s.editingId === object.id)
   const p = object.props
   const fontVersion = useFontVersion(p.fontFamily, p.bold, p.italic)
@@ -31,7 +31,8 @@ export default function TextNode({ object }: { object: TextObject }) {
     if (!node) return
     const height = node.height()
     if (Math.abs(height - object.height) > 0.5) {
-      useEditorStore.getState().updateGeometry([{ id: object.id, changes: { height } }])
+      // Follows from other edits (or a font loading), so it isn't an undo step of its own.
+      useEditorStore.getState().updateGeometry([{ id: object.id, changes: { height } }], { record: false })
     }
   })
 
@@ -69,7 +70,7 @@ export default function TextNode({ object }: { object: TextObject }) {
       shadowOffsetX={p.shadowOffsetX}
       shadowOffsetY={p.shadowOffsetY}
       shadowOpacity={p.shadowOpacity}
-      visible={!editing}
+      visible={!editing && !object.hidden}
       onDblClick={startEditing}
       onDblTap={startEditing}
     />

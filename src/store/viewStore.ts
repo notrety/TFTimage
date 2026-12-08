@@ -20,6 +20,8 @@ interface ViewState {
   hasFitted: boolean
   spaceDown: boolean
   isPanning: boolean
+  /** Snap guide lines to draw while dragging, in artboard coordinates. */
+  guides: { x: number[]; y: number[] }
 
   setViewport: (width: number, height: number) => void
   setPan: (x: number, y: number) => void
@@ -28,6 +30,7 @@ interface ViewState {
   fitToScreen: () => void
   setSpaceDown: (down: boolean) => void
   setPanning: (panning: boolean) => void
+  setGuides: (guides: { x: number[]; y: number[] }) => void
 }
 
 export const useViewStore = create<ViewState>()((set, get) => ({
@@ -39,6 +42,7 @@ export const useViewStore = create<ViewState>()((set, get) => ({
   hasFitted: false,
   spaceDown: false,
   isPanning: false,
+  guides: { x: [], y: [] },
 
   setViewport: (viewportWidth, viewportHeight) => {
     set({ viewportWidth, viewportHeight })
@@ -74,4 +78,5 @@ export const useViewStore = create<ViewState>()((set, get) => ({
 
   setSpaceDown: (spaceDown) => set({ spaceDown }),
   setPanning: (isPanning) => set({ isPanning }),
+  setGuides: (guides) => set({ guides }),
 }))

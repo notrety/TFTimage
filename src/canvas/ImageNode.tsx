@@ -5,7 +5,7 @@ import { useObjectInteraction } from './useObjectInteraction.ts'
 
 export default function ImageNode({ object }: { object: ImageObject }) {
   const image = useImage(object.props.src)
-  const interaction = useObjectInteraction(object.id)
+  const interaction = useObjectInteraction(object)
 
   return (
     <KonvaImage

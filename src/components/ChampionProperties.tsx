@@ -16,7 +16,9 @@ export default function ChampionProperties({ object }: { object: ChampionObject 
   const { borderWidth, rounded, stars, cost } = object.props
 
   const set = (changes: Partial<ChampionProps>) =>
-    updateObject(object.id, (o) => (o.type === 'champion' ? { ...o, props: { ...o.props, ...changes } } : o))
+    updateObject(object.id, (o) => (o.type === 'champion' ? { ...o, props: { ...o.props, ...changes } } : o), {
+      coalesce: `champion:${object.id}:${Object.keys(changes).join()}`,
+    })
 
   return (
     <div className="space-y-2 border-t border-neutral-700 pt-3">
