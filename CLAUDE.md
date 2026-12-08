@@ -13,7 +13,7 @@ The full spec and build phases are in `PLAN.md`. Read it before starting any pha
 
 ## Project structure
 ```
-scripts/fetch-tft-data.ts   # downloads current-set data + icons from Community Dragon
+scripts/fetch-tft-data.ts   # downloads current-set data + icons from Riot's Data Dragon
 public/assets/tft/          # downloaded icons (generated, do not hand-edit)
 src/data/tft.json           # normalized game data (generated)
 src/components/             # UI: Sidebar, Toolbar, PropertiesPanel, Canvas

@@ -38,8 +38,8 @@ A website where I can drag TFT champions, items, augments and traits onto a canv
 
 ## Phase 2: TFT asset library
 - `scripts/fetch-tft-data.ts` (run with `npm run fetch-data`):
-  - Download the TFT data JSON from Community Dragon (`https://raw.communitydragon.org/latest/cdragon/tft/en_us.json`). Inspect its real structure first. Don't assume field names.
-  - Pick out the **current set** only: champions (name, cost, traits, icon), traits, items and augments. Filter out non-playable units, tutorial/test entries and duplicates.
+  - Download the TFT data from Riot's Data Dragon (latest version from `https://ddragon.leagueoflegends.com/api/versions.json`, then `/cdn/{version}/data/en_US/tft-{champion,item,augments,trait}.json`). Inspect its real structure first. Don't assume field names. (Switched from Community Dragon, which lagged a set behind.)
+  - Pick out the **current set** only: champions (name, cost, icon), traits, items and augments. (Data Dragon does not list champion traits.) Filter out non-playable units, tutorial/test entries and duplicates.
   - Work out the icon URLs from the paths in the JSON (verify the conversion by actually downloading a few) and save the icons as PNG/WebP in `public/assets/tft/{champions,items,augments,traits}/`.
   - Write normalized data to `src/data/tft.json`: `{ set, patch, champions[], items[], augments[], traits[] }` with local icon paths.
   - Log counts per category and any icons that failed to download.

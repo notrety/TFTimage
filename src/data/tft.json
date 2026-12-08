@@ -1,0 +1,3498 @@
+{
+  "set": 19,
+  "patch": "16.23",
+  "version": "16.23.1",
+  "champions": [
+    {
+      "id": "DA_Elise19",
+      "name": "Elise",
+      "cost": 1,
+      "icon": "/assets/tft/champions/da_elise19.png"
+    },
+    {
+      "id": "DA_Gnar19",
+      "name": "Gnar",
+      "cost": 1,
+      "icon": "/assets/tft/champions/da_gnar19.png"
+    },
+    {
+      "id": "DA_Katarina19",
+      "name": "Katarina",
+      "cost": 1,
+      "icon": "/assets/tft/champions/da_katarina19.png"
+    },
+    {
+      "id": "DA_Kayn19",
+      "name": "Kayn",
+      "cost": 1,
+      "icon": "/assets/tft/champions/da_kayn19.png"
+    },
+    {
+      "id": "DA_Kennen19",
+      "name": "Kennen",
+      "cost": 1,
+      "icon": "/assets/tft/champions/da_kennen19.png"
+    },
+    {
+      "id": "DA_Kobuko19",
+      "name": "Kobuko",
+      "cost": 1,
+      "icon": "/assets/tft/champions/da_kobuko19.png"
+    },
+    {
+      "id": "DA_Lillia19",
+      "name": "Lillia",
+      "cost": 1,
+      "icon": "/assets/tft/champions/da_lillia19.png"
+    },
+    {
+      "id": "DA_Neeko19",
+      "name": "Neeko",
+      "cost": 1,
+      "icon": "/assets/tft/champions/da_neeko19.png"
+    },
+    {
+      "id": "DA_Olaf19",
+      "name": "Olaf",
+      "cost": 1,
+      "icon": "/assets/tft/champions/da_olaf19.png"
+    },
+    {
+      "id": "DA_Sett19",
+      "name": "Sett",
+      "cost": 1,
+      "icon": "/assets/tft/champions/da_sett19.png"
+    },
+    {
+      "id": "DA_Taric19",
+      "name": "Taric",
+      "cost": 1,
+      "icon": "/assets/tft/champions/da_taric19.png"
+    },
+    {
+      "id": "DA_Varus19",
+      "name": "Varus",
+      "cost": 1,
+      "icon": "/assets/tft/champions/da_varus19.png"
+    },
+    {
+      "id": "DA_Yunara19",
+      "name": "Yunara",
+      "cost": 1,
+      "icon": "/assets/tft/champions/da_yunara19.png"
+    },
+    {
+      "id": "DA_Ziggs19",
+      "name": "Ziggs",
+      "cost": 1,
+      "icon": "/assets/tft/champions/da_ziggs19.png"
+    },
+    {
+      "id": "DA_Zoe19",
+      "name": "Zoe",
+      "cost": 1,
+      "icon": "/assets/tft/champions/da_zoe19.png"
+    },
+    {
+      "id": "DA_Annie19",
+      "name": "Annie",
+      "cost": 2,
+      "icon": "/assets/tft/champions/da_annie19.png"
+    },
+    {
+      "id": "DA_Ashe19",
+      "name": "Ashe",
+      "cost": 2,
+      "icon": "/assets/tft/champions/da_ashe19.png"
+    },
+    {
+      "id": "DA_Camille19",
+      "name": "Camille",
+      "cost": 2,
+      "icon": "/assets/tft/champions/da_camille19.png"
+    },
+    {
+      "id": "DA_Ezreal19",
+      "name": "Ezreal",
+      "cost": 2,
+      "icon": "/assets/tft/champions/da_ezreal19.png"
+    },
+    {
+      "id": "DA_Gragas19",
+      "name": "Gragas",
+      "cost": 2,
+      "icon": "/assets/tft/champions/da_gragas19.png"
+    },
+    {
+      "id": "DA_Illaoi19",
+      "name": "Illaoi",
+      "cost": 2,
+      "icon": "/assets/tft/champions/da_illaoi19.png"
+    },
+    {
+      "id": "DA_Jax19",
+      "name": "Jax",
+      "cost": 2,
+      "icon": "/assets/tft/champions/da_jax19.png"
+    },
+    {
+      "id": "DA_Karthus19",
+      "name": "Karthus",
+      "cost": 2,
+      "icon": "/assets/tft/champions/da_karthus19.png"
+    },
+    {
+      "id": "DA_Lucian19",
+      "name": "Lucian",
+      "cost": 2,
+      "icon": "/assets/tft/champions/da_lucian19.png"
+    },
+    {
+      "id": "DA_Lulu19",
+      "name": "Lulu",
+      "cost": 2,
+      "icon": "/assets/tft/champions/da_lulu19.png"
+    },
+    {
+      "id": "DA_Lux19",
+      "name": "Lux",
+      "cost": 2,
+      "icon": "/assets/tft/champions/da_lux19.png"
+    },
+    {
+      "id": "DA_Nasus19",
+      "name": "Nasus",
+      "cost": 2,
+      "icon": "/assets/tft/champions/da_nasus19.png"
+    },
+    {
+      "id": "DA_Qiyana19",
+      "name": "Qiyana",
+      "cost": 2,
+      "icon": "/assets/tft/champions/da_qiyana19.png"
+    },
+    {
+      "id": "DA_RenataGlasc19",
+      "name": "Renata Glasc",
+      "cost": 2,
+      "icon": "/assets/tft/champions/da_renataglasc19.png"
+    },
+    {
+      "id": "DA_Renekton19",
+      "name": "Renekton",
+      "cost": 2,
+      "icon": "/assets/tft/champions/da_renekton19.png"
+    },
+    {
+      "id": "DA_Samira19",
+      "name": "Samira",
+      "cost": 2,
+      "icon": "/assets/tft/champions/da_samira19.png"
+    },
+    {
+      "id": "DA_Seraphine19_Indie",
+      "name": "Seraphine",
+      "cost": 2,
+      "icon": "/assets/tft/champions/da_seraphine19_indie.png"
+    },
+    {
+      "id": "DA_Tristana19",
+      "name": "Tristana",
+      "cost": 2,
+      "icon": "/assets/tft/champions/da_tristana19.png"
+    },
+    {
+      "id": "DA_Amumu19",
+      "name": "Amumu",
+      "cost": 3,
+      "icon": "/assets/tft/champions/da_amumu19.png"
+    },
+    {
+      "id": "DA_Bard19",
+      "name": "Bard",
+      "cost": 3,
+      "icon": "/assets/tft/champions/da_bard19.png"
+    },
+    {
+      "id": "DA_Braum19",
+      "name": "Braum",
+      "cost": 3,
+      "icon": "/assets/tft/champions/da_braum19.png"
+    },
+    {
+      "id": "DA_Briar19",
+      "name": "Briar",
+      "cost": 3,
+      "icon": "/assets/tft/champions/da_briar19.png"
+    },
+    {
+      "id": "DA_Draven19",
+      "name": "Draven",
+      "cost": 3,
+      "icon": "/assets/tft/champions/da_draven19.png"
+    },
+    {
+      "id": "DA_Ekko19",
+      "name": "Ekko",
+      "cost": 3,
+      "icon": "/assets/tft/champions/da_ekko19.png"
+    },
+    {
+      "id": "DA_Evelynn19",
+      "name": "Evelynn",
+      "cost": 3,
+      "icon": "/assets/tft/champions/da_evelynn19.png"
+    },
+    {
+      "id": "DA_Galio19",
+      "name": "Galio",
+      "cost": 3,
+      "icon": "/assets/tft/champions/da_galio19.png"
+    },
+    {
+      "id": "DA_KSante19",
+      "name": "K'Sante",
+      "cost": 3,
+      "icon": "/assets/tft/champions/da_ksante19.png"
+    },
+    {
+      "id": "DA_Kaisa19",
+      "name": "Kai'Sa",
+      "cost": 3,
+      "icon": "/assets/tft/champions/da_kaisa19.png"
+    },
+    {
+      "id": "DA_Malzahar19",
+      "name": "Malzahar",
+      "cost": 3,
+      "icon": "/assets/tft/champions/da_malzahar19.png"
+    },
+    {
+      "id": "DA_Senna19",
+      "name": "Senna",
+      "cost": 3,
+      "icon": "/assets/tft/champions/da_senna19.png"
+    },
+    {
+      "id": "DA_Swain19",
+      "name": "Swain",
+      "cost": 3,
+      "icon": "/assets/tft/champions/da_swain19.png"
+    },
+    {
+      "id": "DA_Syndra19",
+      "name": "Syndra",
+      "cost": 3,
+      "icon": "/assets/tft/champions/da_syndra19.png"
+    },
+    {
+      "id": "DA_Tibbers19",
+      "name": "Tibbers",
+      "cost": 3,
+      "icon": "/assets/tft/champions/da_tibbers19.png"
+    },
+    {
+      "id": "DA_Viego19",
+      "name": "Viego",
+      "cost": 3,
+      "icon": "/assets/tft/champions/da_viego19.png"
+    },
+    {
+      "id": "DA_19_Ahri",
+      "name": "Ahri",
+      "cost": 4,
+      "icon": "/assets/tft/champions/da_19_ahri.png"
+    },
+    {
+      "id": "DA_Alistar19",
+      "name": "Alistar",
+      "cost": 4,
+      "icon": "/assets/tft/champions/da_alistar19.png"
+    },
+    {
+      "id": "DA_Alune19",
+      "name": "Alune",
+      "cost": 4,
+      "icon": "/assets/tft/champions/da_alune19.png"
+    },
+    {
+      "id": "DA_Aurora19",
+      "name": "Aurora",
+      "cost": 4,
+      "icon": "/assets/tft/champions/da_aurora19.png"
+    },
+    {
+      "id": "DA_Garen19",
+      "name": "Garen",
+      "cost": 4,
+      "icon": "/assets/tft/champions/da_garen19.png"
+    },
+    {
+      "id": "DA_Graves19",
+      "name": "Graves",
+      "cost": 4,
+      "icon": "/assets/tft/champions/da_graves19.png"
+    },
+    {
+      "id": "DA_Jhin19",
+      "name": "Jhin",
+      "cost": 4,
+      "icon": "/assets/tft/champions/da_jhin19.png"
+    },
+    {
+      "id": "DA_Jinx19",
+      "name": "Jinx",
+      "cost": 4,
+      "icon": "/assets/tft/champions/da_jinx19.png"
+    },
+    {
+      "id": "DA_Kayle19",
+      "name": "Kayle",
+      "cost": 4,
+      "icon": "/assets/tft/champions/da_kayle19.png"
+    },
+    {
+      "id": "DA_Leona19",
+      "name": "Leona",
+      "cost": 4,
+      "icon": "/assets/tft/champions/da_leona19.png"
+    },
+    {
+      "id": "DA_Locke19",
+      "name": "Locke",
+      "cost": 4,
+      "icon": "/assets/tft/champions/da_locke19.png"
+    },
+    {
+      "id": "DA_Mel19",
+      "name": "Mel",
+      "cost": 4,
+      "icon": "/assets/tft/champions/da_mel19.png"
+    },
+    {
+      "id": "DA_Shyvana19",
+      "name": "Shyvana",
+      "cost": 4,
+      "icon": "/assets/tft/champions/da_shyvana19.png"
+    },
+    {
+      "id": "DA_Thresh19",
+      "name": "Thresh",
+      "cost": 4,
+      "icon": "/assets/tft/champions/da_thresh19.png"
+    },
+    {
+      "id": "DA_Vayne19",
+      "name": "Vayne",
+      "cost": 4,
+      "icon": "/assets/tft/champions/da_vayne19.png"
+    },
+    {
+      "id": "DA_Wukong19",
+      "name": "Wukong",
+      "cost": 4,
+      "icon": "/assets/tft/champions/da_wukong19.png"
+    },
+    {
+      "id": "DA_Xayah19",
+      "name": "Xayah",
+      "cost": 4,
+      "icon": "/assets/tft/champions/da_xayah19.png"
+    },
+    {
+      "id": "DA_Yasuo19",
+      "name": "Yasuo",
+      "cost": 4,
+      "icon": "/assets/tft/champions/da_yasuo19.png"
+    },
+    {
+      "id": "DA_Yone19",
+      "name": "Yone",
+      "cost": 4,
+      "icon": "/assets/tft/champions/da_yone19.png"
+    },
+    {
+      "id": "DA_Yorick19",
+      "name": "Yorick",
+      "cost": 4,
+      "icon": "/assets/tft/champions/da_yorick19.png"
+    },
+    {
+      "id": "DA_Yuumi19",
+      "name": "Yuumi",
+      "cost": 4,
+      "icon": "/assets/tft/champions/da_yuumi19.png"
+    },
+    {
+      "id": "DA_Zac19",
+      "name": "Zac",
+      "cost": 4,
+      "icon": "/assets/tft/champions/da_zac19.png"
+    },
+    {
+      "id": "DA_Akali_TrueDamage19",
+      "name": "Akali",
+      "cost": 5,
+      "icon": "/assets/tft/champions/da_akali_truedamage19.png"
+    },
+    {
+      "id": "DA_AkaliKDA19",
+      "name": "Akali",
+      "cost": 5,
+      "icon": "/assets/tft/champions/da_akalikda19.png"
+    },
+    {
+      "id": "DA_Aphelios19",
+      "name": "Aphelios",
+      "cost": 5,
+      "icon": "/assets/tft/champions/da_aphelios19.png"
+    },
+    {
+      "id": "DA_DrMundo19",
+      "name": "Dr. Mundo",
+      "cost": 5,
+      "icon": "/assets/tft/champions/da_drmundo19.png"
+    },
+    {
+      "id": "DA_Gwen19",
+      "name": "Gwen",
+      "cost": 5,
+      "icon": "/assets/tft/champions/da_gwen19.png"
+    },
+    {
+      "id": "DA_Janna19",
+      "name": "Janna",
+      "cost": 5,
+      "icon": "/assets/tft/champions/da_janna19.png"
+    },
+    {
+      "id": "DA_LeeSin19",
+      "name": "Lee Sin",
+      "cost": 5,
+      "icon": "/assets/tft/champions/da_leesin19.png"
+    },
+    {
+      "id": "DA_MissFortune19",
+      "name": "Miss Fortune",
+      "cost": 5,
+      "icon": "/assets/tft/champions/da_missfortune19.png"
+    },
+    {
+      "id": "DA_Mordekaiser19",
+      "name": "Mordekaiser",
+      "cost": 5,
+      "icon": "/assets/tft/champions/da_mordekaiser19.png"
+    },
+    {
+      "id": "DA_Nidalee19",
+      "name": "Nidalee",
+      "cost": 5,
+      "icon": "/assets/tft/champions/da_nidalee19.png"
+    },
+    {
+      "id": "DA_Nunu19",
+      "name": "Nunu & Willump",
+      "cost": 5,
+      "icon": "/assets/tft/champions/da_nunu19.png"
+    },
+    {
+      "id": "DA_Pyke19",
+      "name": "Pyke",
+      "cost": 5,
+      "icon": "/assets/tft/champions/da_pyke19.png"
+    },
+    {
+      "id": "DA_Rell19",
+      "name": "Rell",
+      "cost": 5,
+      "icon": "/assets/tft/champions/da_rell19.png"
+    },
+    {
+      "id": "DA_Taliyah19",
+      "name": "Taliyah",
+      "cost": 5,
+      "icon": "/assets/tft/champions/da_taliyah19.png"
+    },
+    {
+      "id": "DA_Teemo19",
+      "name": "Teemo",
+      "cost": 5,
+      "icon": "/assets/tft/champions/da_teemo19.png"
+    },
+    {
+      "id": "DA_TwistedFate19",
+      "name": "Twisted Fate",
+      "cost": 5,
+      "icon": "/assets/tft/champions/da_twistedfate19.png"
+    },
+    {
+      "id": "DA_Vi19",
+      "name": "Vi",
+      "cost": 5,
+      "icon": "/assets/tft/champions/da_vi19.png"
+    },
+    {
+      "id": "DA_Vladimir19",
+      "name": "Vladimir",
+      "cost": 5,
+      "icon": "/assets/tft/champions/da_vladimir19.png"
+    },
+    {
+      "id": "DA_Zeri19",
+      "name": "Zeri",
+      "cost": 5,
+      "icon": "/assets/tft/champions/da_zeri19.png"
+    },
+    {
+      "id": "DA_BaronNashor19",
+      "name": "Baron Nashor",
+      "cost": 7,
+      "icon": "/assets/tft/champions/da_baronnashor19.png"
+    },
+    {
+      "id": "DA_Rakan19",
+      "name": "Rakan",
+      "cost": 7,
+      "icon": "/assets/tft/champions/da_rakan19.png"
+    },
+    {
+      "id": "DA_Smeech19",
+      "name": "Smeech",
+      "cost": 7,
+      "icon": "/assets/tft/champions/da_smeech19.png"
+    },
+    {
+      "id": "DA_Sona19",
+      "name": "Sona",
+      "cost": 7,
+      "icon": "/assets/tft/champions/da_sona19.png"
+    }
+  ],
+  "items": [
+    {
+      "id": "DA_AdaptiveHelm",
+      "name": "Adaptive Helm",
+      "category": "completed",
+      "icon": "/assets/tft/items/da_adaptivehelm.png"
+    },
+    {
+      "id": "DA_Artifact_AegisOfDawn",
+      "name": "Aegis of Dawn",
+      "category": "artifact",
+      "icon": "/assets/tft/items/da_artifact_aegisofdawn.png"
+    },
+    {
+      "id": "DA_Artifact_AegisOfDusk",
+      "name": "Aegis of Dusk",
+      "category": "artifact",
+      "icon": "/assets/tft/items/da_artifact_aegisofdusk.png"
+    },
+    {
+      "id": "DA_Arcanist19_Emblem",
+      "name": "Arcanist Emblem",
+      "category": "emblem",
+      "icon": "/assets/tft/items/da_arcanist19_emblem.png"
+    },
+    {
+      "id": "DA_ArchangelsStaff",
+      "name": "Archangel's Staff",
+      "category": "completed",
+      "icon": "/assets/tft/items/da_archangelsstaff.png"
+    },
+    {
+      "id": "DA_Component_BFSword",
+      "name": "B.F. Sword",
+      "category": "component",
+      "icon": "/assets/tft/items/da_component_bfsword.png"
+    },
+    {
+      "id": "DA_Bard19_UniqueItem",
+      "name": "Bard's Horn of the Traveler",
+      "category": "special",
+      "icon": "/assets/tft/items/da_bard19_uniqueitem.png"
+    },
+    {
+      "id": "DA_Oceansong19_Emblem",
+      "name": "Beach Pop Emblem",
+      "category": "emblem",
+      "icon": "/assets/tft/items/da_oceansong19_emblem.png"
+    },
+    {
+      "id": "DA_Artifact_BlightingJewel",
+      "name": "Blighting Jewel",
+      "category": "artifact",
+      "icon": "/assets/tft/items/da_artifact_blightingjewel.png"
+    },
+    {
+      "id": "DA_Bloodthirster",
+      "name": "Bloodthirster",
+      "category": "completed",
+      "icon": "/assets/tft/items/da_bloodthirster.png"
+    },
+    {
+      "id": "DA_BlueBuff",
+      "name": "Blue Buff",
+      "category": "completed",
+      "icon": "/assets/tft/items/da_bluebuff.png"
+    },
+    {
+      "id": "DA_Bodyguard19_Emblem",
+      "name": "Bodyguard Emblem",
+      "category": "emblem",
+      "icon": "/assets/tft/items/da_bodyguard19_emblem.png"
+    },
+    {
+      "id": "DA_BrambleVest",
+      "name": "Bramble Vest",
+      "category": "completed",
+      "icon": "/assets/tft/items/da_bramblevest.png"
+    },
+    {
+      "id": "DA_Artifact_CappaJuice",
+      "name": "Cappa Juice",
+      "category": "artifact",
+      "icon": "/assets/tft/items/da_artifact_cappajuice.png"
+    },
+    {
+      "id": "DA_Component_ChainVest",
+      "name": "Chain Vest",
+      "category": "component",
+      "icon": "/assets/tft/items/da_component_chainvest.png"
+    },
+    {
+      "id": "DA_ChaliceOfPower",
+      "name": "Chalice of Power",
+      "category": "completed",
+      "icon": "/assets/tft/items/da_chaliceofpower.png"
+    },
+    {
+      "id": "DA_Choreographer19_Emblem",
+      "name": "Choreographer Emblem",
+      "category": "emblem",
+      "icon": "/assets/tft/items/da_choreographer19_emblem.png"
+    },
+    {
+      "id": "DA_Virtuosos19_Emblem",
+      "name": "Classical Emblem",
+      "category": "emblem",
+      "icon": "/assets/tft/items/da_virtuosos19_emblem.png"
+    },
+    {
+      "id": "DA_Crownguard",
+      "name": "Crownguard",
+      "category": "completed",
+      "icon": "/assets/tft/items/da_crownguard.png"
+    },
+    {
+      "id": "DA_Artifact_Dawncore",
+      "name": "Dawncore",
+      "category": "artifact",
+      "icon": "/assets/tft/items/da_artifact_dawncore.png"
+    },
+    {
+      "id": "DA_Artifact_DeathsDefiance",
+      "name": "Death's Defiance",
+      "category": "artifact",
+      "icon": "/assets/tft/items/da_artifact_deathsdefiance.png"
+    },
+    {
+      "id": "DA_Deathblade",
+      "name": "Deathblade",
+      "category": "completed",
+      "icon": "/assets/tft/items/da_deathblade.png"
+    },
+    {
+      "id": "DA_DragonsClaw",
+      "name": "Dragon's Claw",
+      "category": "completed",
+      "icon": "/assets/tft/items/da_dragonsclaw.png"
+    },
+    {
+      "id": "DA_EdgeOfNight",
+      "name": "Edge of Night",
+      "category": "completed",
+      "icon": "/assets/tft/items/da_edgeofnight.png"
+    },
+    {
+      "id": "DA_IonicSpark19_GreaterEncore",
+      "name": "Encore",
+      "category": "special",
+      "icon": "/assets/tft/items/da_ionicspark19_greaterencore.png"
+    },
+    {
+      "id": "DA_IonicSpark19_SmallASConsumable",
+      "name": "Energetic Charm",
+      "category": "special",
+      "icon": "/assets/tft/items/da_ionicspark19_smallasconsumable.png"
+    },
+    {
+      "id": "DA_Artifact_EternalPact",
+      "name": "Eternal Pact",
+      "category": "artifact",
+      "icon": "/assets/tft/items/da_artifact_eternalpact.png"
+    },
+    {
+      "id": "DA_Evenshroud",
+      "name": "Evenshroud",
+      "category": "completed",
+      "icon": "/assets/tft/items/da_evenshroud.png"
+    },
+    {
+      "id": "DA_IonicSpark19_SmallADConsumable",
+      "name": "Fearless Charm",
+      "category": "special",
+      "icon": "/assets/tft/items/da_ionicspark19_smalladconsumable.png"
+    },
+    {
+      "id": "DA_Artifact_Fishbones",
+      "name": "Fishbones",
+      "category": "artifact",
+      "icon": "/assets/tft/items/da_artifact_fishbones.png"
+    },
+    {
+      "id": "DA_Artifact_NavoriFlickerblade",
+      "name": "Flickerblades",
+      "category": "artifact",
+      "icon": "/assets/tft/items/da_artifact_navoriflickerblade.png"
+    },
+    {
+      "id": "DA_Artifact_ForbiddenIdol",
+      "name": "Forbidden Idol",
+      "category": "artifact",
+      "icon": "/assets/tft/items/da_artifact_forbiddenidol.png"
+    },
+    {
+      "id": "DA_Frontman19_Emblem",
+      "name": "Frontman Emblem",
+      "category": "emblem",
+      "icon": "/assets/tft/items/da_frontman19_emblem.png"
+    },
+    {
+      "id": "DA_Component_FryingPan",
+      "name": "Frying Pan",
+      "category": "component",
+      "icon": "/assets/tft/items/da_component_fryingpan.png"
+    },
+    {
+      "id": "DA_Artifact_GamblersBlade",
+      "name": "Gambler's Blade",
+      "category": "artifact",
+      "icon": "/assets/tft/items/da_artifact_gamblersblade.png"
+    },
+    {
+      "id": "DA_GargoyleStoneplate",
+      "name": "Gargoyle Stoneplate",
+      "category": "completed",
+      "icon": "/assets/tft/items/da_gargoylestoneplate.png"
+    },
+    {
+      "id": "DA_GiantSlayer",
+      "name": "Giant Slayer",
+      "category": "completed",
+      "icon": "/assets/tft/items/da_giantslayer.png"
+    },
+    {
+      "id": "DA_Component_GiantsBelt",
+      "name": "Giant's Belt",
+      "category": "component",
+      "icon": "/assets/tft/items/da_component_giantsbelt.png"
+    },
+    {
+      "id": "DA_Artifact_GoldCollector",
+      "name": "Gold Collector",
+      "category": "artifact",
+      "icon": "/assets/tft/items/da_artifact_goldcollector.png"
+    },
+    {
+      "id": "DA_GuinsoosRageblade",
+      "name": "Guinsoo's Rageblade",
+      "category": "completed",
+      "icon": "/assets/tft/items/da_guinsoosrageblade.png"
+    },
+    {
+      "id": "DA_HandOfJustice",
+      "name": "Hand Of Justice",
+      "category": "completed",
+      "icon": "/assets/tft/items/da_handofjustice.png"
+    },
+    {
+      "id": "DA_Heartsteel19_Emblem",
+      "name": "Heartsteel Emblem",
+      "category": "emblem",
+      "icon": "/assets/tft/items/da_heartsteel19_emblem.png"
+    },
+    {
+      "id": "DA_Heartsteel19_PrismaticQuestItem",
+      "name": "Heartsteel Prismatic Quest",
+      "category": "special",
+      "icon": "/assets/tft/items/da_heartsteel19_prismaticquestitem.png"
+    },
+    {
+      "id": "DA_Artifact_HellfireHatchet",
+      "name": "Hellfire Hatchet",
+      "category": "artifact",
+      "icon": "/assets/tft/items/da_artifact_hellfirehatchet.png"
+    },
+    {
+      "id": "DA_HextechGunblade",
+      "name": "Hextech Gunblade",
+      "category": "completed",
+      "icon": "/assets/tft/items/da_hextechgunblade.png"
+    },
+    {
+      "id": "DA_Hitmaker19_Emblem",
+      "name": "Hitmaker Emblem",
+      "category": "emblem",
+      "icon": "/assets/tft/items/da_hitmaker19_emblem.png"
+    },
+    {
+      "id": "DA_Artifact_HorizonFocus",
+      "name": "Horizon Focus",
+      "category": "artifact",
+      "icon": "/assets/tft/items/da_artifact_horizonfocus.png"
+    },
+    {
+      "id": "DA_Artifact_Hullcrusher",
+      "name": "Hullcrusher",
+      "category": "artifact",
+      "icon": "/assets/tft/items/da_artifact_hullcrusher.png"
+    },
+    {
+      "id": "DA_IllBeats19_Emblem",
+      "name": "IllBeats Emblem",
+      "category": "emblem",
+      "icon": "/assets/tft/items/da_illbeats19_emblem.png"
+    },
+    {
+      "id": "DA_InfinityEdge",
+      "name": "Infinity Edge",
+      "category": "completed",
+      "icon": "/assets/tft/items/da_infinityedge.png"
+    },
+    {
+      "id": "DA_Artifact_InfinityForce",
+      "name": "Infinity Force",
+      "category": "artifact",
+      "icon": "/assets/tft/items/da_artifact_infinityforce.png"
+    },
+    {
+      "id": "DA_IonicSpark",
+      "name": "Ionic Spark",
+      "category": "completed",
+      "icon": "/assets/tft/items/da_ionicspark.png"
+    },
+    {
+      "id": "DA_IonicSpark19_Emblem",
+      "name": "Ionic Spark Emblem",
+      "category": "emblem",
+      "icon": "/assets/tft/items/da_ionicspark19_emblem.png"
+    },
+    {
+      "id": "DA_IonicSpark19_PrismaticQuestItem",
+      "name": "Ionic Spark Prismatic Quest",
+      "category": "special",
+      "icon": "/assets/tft/items/da_ionicspark19_prismaticquestitem.png"
+    },
+    {
+      "id": "DA_Jazz19_Emblem",
+      "name": "Jazz Emblem",
+      "category": "emblem",
+      "icon": "/assets/tft/items/da_jazz19_emblem.png"
+    },
+    {
+      "id": "DA_JeweledGauntlet",
+      "name": "Jeweled Gauntlet",
+      "category": "completed",
+      "icon": "/assets/tft/items/da_jeweledgauntlet.png"
+    },
+    {
+      "id": "DA_IonicSpark19_SmallHPConsumable",
+      "name": "Joyous Charm",
+      "category": "special",
+      "icon": "/assets/tft/items/da_ionicspark19_smallhpconsumable.png"
+    },
+    {
+      "id": "DA_Juggernaut19_Emblem",
+      "name": "Juggernaut Emblem",
+      "category": "emblem",
+      "icon": "/assets/tft/items/da_juggernaut19_emblem.png"
+    },
+    {
+      "id": "DA_KDA19_Emblem",
+      "name": "K/DA Emblem",
+      "category": "emblem",
+      "icon": "/assets/tft/items/da_kda19_emblem.png"
+    },
+    {
+      "id": "DA_KDA19_PrismaticQuestItem",
+      "name": "KDA Prismatic Quest",
+      "category": "special",
+      "icon": "/assets/tft/items/da_kda19_prismaticquestitem.png"
+    },
+    {
+      "id": "DA_KrakensFury",
+      "name": "Kraken's Fury",
+      "category": "completed",
+      "icon": "/assets/tft/items/da_krakensfury.png"
+    },
+    {
+      "id": "DA_IonicSpark19_LargeAPConsumable",
+      "name": "Large Hex Mix",
+      "category": "special",
+      "icon": "/assets/tft/items/da_ionicspark19_largeapconsumable.png"
+    },
+    {
+      "id": "DA_IonicSpark19_LargeCritConsumable",
+      "name": "Large Purritos Bag",
+      "category": "special",
+      "icon": "/assets/tft/items/da_ionicspark19_largecritconsumable.png"
+    },
+    {
+      "id": "DA_IonicSpark19_LargeASConsumable",
+      "name": "Large Shark Chips",
+      "category": "special",
+      "icon": "/assets/tft/items/da_ionicspark19_largeasconsumable.png"
+    },
+    {
+      "id": "DA_IonicSpark19_LargeHPConsumable",
+      "name": "Large SHREDDED Celery",
+      "category": "special",
+      "icon": "/assets/tft/items/da_ionicspark19_largehpconsumable.png"
+    },
+    {
+      "id": "DA_LastWhisper",
+      "name": "Last Whisper",
+      "category": "completed",
+      "icon": "/assets/tft/items/da_lastwhisper.png"
+    },
+    {
+      "id": "DA_Artifact_LichBane",
+      "name": "Lich Bane",
+      "category": "artifact",
+      "icon": "/assets/tft/items/da_artifact_lichbane.png"
+    },
+    {
+      "id": "DA_Artifact_LightshieldCrest",
+      "name": "Lightshield Crest",
+      "category": "artifact",
+      "icon": "/assets/tft/items/da_artifact_lightshieldcrest.png"
+    },
+    {
+      "id": "DA_IonicSpark19_SmallCritConsumable",
+      "name": "Lucky Charm",
+      "category": "special",
+      "icon": "/assets/tft/items/da_ionicspark19_smallcritconsumable.png"
+    },
+    {
+      "id": "DA_Artifact_LudensTempest",
+      "name": "Luden's Tempest",
+      "category": "artifact",
+      "icon": "/assets/tft/items/da_artifact_ludenstempest.png"
+    },
+    {
+      "id": "DA_Manager19_Emblem",
+      "name": "Manager Emblem",
+      "category": "emblem",
+      "icon": "/assets/tft/items/da_manager19_emblem.png"
+    },
+    {
+      "id": "DA_Artifact_Manazane",
+      "name": "Manazane",
+      "category": "artifact",
+      "icon": "/assets/tft/items/da_artifact_manazane.png"
+    },
+    {
+      "id": "DA_Artifact_Mittens",
+      "name": "Mittens",
+      "category": "artifact",
+      "icon": "/assets/tft/items/da_artifact_mittens.png"
+    },
+    {
+      "id": "DA_Artifact_MogulsMail",
+      "name": "Mogul's Mail",
+      "category": "artifact",
+      "icon": "/assets/tft/items/da_artifact_mogulsmail.png"
+    },
+    {
+      "id": "DA_Morellonomicon",
+      "name": "Morellonomicon",
+      "category": "completed",
+      "icon": "/assets/tft/items/da_morellonomicon.png"
+    },
+    {
+      "id": "DA_NashorsTooth",
+      "name": "Nashor's Tooth",
+      "category": "completed",
+      "icon": "/assets/tft/items/da_nashorstooth.png"
+    },
+    {
+      "id": "DA_Component_NeedlesslyLargeRod",
+      "name": "Needlessly Large Rod",
+      "category": "component",
+      "icon": "/assets/tft/items/da_component_needlesslylargerod.png"
+    },
+    {
+      "id": "DA_Component_NegatronCloak",
+      "name": "Negatron Cloak",
+      "category": "component",
+      "icon": "/assets/tft/items/da_component_negatroncloak.png"
+    },
+    {
+      "id": "DA_IonicSpark19_SmallAPConsumable",
+      "name": "Passion Charm",
+      "category": "special",
+      "icon": "/assets/tft/items/da_ionicspark19_smallapconsumable.png"
+    },
+    {
+      "id": "DA_Pentakill19_Emblem",
+      "name": "Pentakill Emblem",
+      "category": "emblem",
+      "icon": "/assets/tft/items/da_pentakill19_emblem.png"
+    },
+    {
+      "id": "DA_Pentakill19_PrismaticQuestItem",
+      "name": "Pentakill Prismatic Quest",
+      "category": "special",
+      "icon": "/assets/tft/items/da_pentakill19_prismaticquestitem.png"
+    },
+    {
+      "id": "DA_CrownguardRadiant",
+      "name": "Prismatic Crownguard",
+      "category": "radiant",
+      "icon": "/assets/tft/items/da_crownguardradiant.png"
+    },
+    {
+      "id": "TFT_Emblem_CHANGEME",
+      "name": "Prodigy Emblem",
+      "category": "emblem",
+      "icon": "/assets/tft/items/tft_emblem_changeme.png"
+    },
+    {
+      "id": "DA_ProtectorsVow",
+      "name": "Protector's Vow",
+      "category": "completed",
+      "icon": "/assets/tft/items/da_protectorsvow.png"
+    },
+    {
+      "id": "DA_Quicksilver",
+      "name": "Quicksilver",
+      "category": "completed",
+      "icon": "/assets/tft/items/da_quicksilver.png"
+    },
+    {
+      "id": "DA_RabadonsDeathcap",
+      "name": "Rabadon's Deathcap",
+      "category": "completed",
+      "icon": "/assets/tft/items/da_rabadonsdeathcap.png"
+    },
+    {
+      "id": "DA_AdaptiveHelm_Radiant",
+      "name": "Radiant Adaptive Helm",
+      "category": "radiant",
+      "icon": "/assets/tft/items/da_adaptivehelm_radiant.png"
+    },
+    {
+      "id": "DA_ArchangelsStaffRadiant",
+      "name": "Radiant Archangel's Staff",
+      "category": "radiant",
+      "icon": "/assets/tft/items/da_archangelsstaffradiant.png"
+    },
+    {
+      "id": "DA_BloodthirsterRadiant",
+      "name": "Radiant Bloodthirster",
+      "category": "radiant",
+      "icon": "/assets/tft/items/da_bloodthirsterradiant.png"
+    },
+    {
+      "id": "DA_BlueBuffRadiant",
+      "name": "Radiant Blue Buff",
+      "category": "radiant",
+      "icon": "/assets/tft/items/da_bluebuffradiant.png"
+    },
+    {
+      "id": "DA_BrambleVestRadiant",
+      "name": "Radiant Bramble Vest",
+      "category": "radiant",
+      "icon": "/assets/tft/items/da_bramblevestradiant.png"
+    },
+    {
+      "id": "DA_DeathbladeRadiant",
+      "name": "Radiant Deathblade",
+      "category": "radiant",
+      "icon": "/assets/tft/items/da_deathbladeradiant.png"
+    },
+    {
+      "id": "DA_DragonsClawRadiant",
+      "name": "Radiant Dragon's Claw",
+      "category": "radiant",
+      "icon": "/assets/tft/items/da_dragonsclawradiant.png"
+    },
+    {
+      "id": "DA_EdgeOfNightRadiant",
+      "name": "Radiant Edge of Night",
+      "category": "radiant",
+      "icon": "/assets/tft/items/da_edgeofnightradiant.png"
+    },
+    {
+      "id": "DA_EvenshroudRadiant",
+      "name": "Radiant Evenshroud",
+      "category": "radiant",
+      "icon": "/assets/tft/items/da_evenshroudradiant.png"
+    },
+    {
+      "id": "DA_GargoyleStoneplate_Radiant",
+      "name": "Radiant Gargoyle Stoneplate",
+      "category": "radiant",
+      "icon": "/assets/tft/items/da_gargoylestoneplate_radiant.png"
+    },
+    {
+      "id": "DA_GiantSlayer_Radiant",
+      "name": "Radiant Giant Slayer",
+      "category": "radiant",
+      "icon": "/assets/tft/items/da_giantslayer_radiant.png"
+    },
+    {
+      "id": "DA_GuinsoosRagebladeRadiant",
+      "name": "Radiant Guinsoo's Rageblade",
+      "category": "radiant",
+      "icon": "/assets/tft/items/da_guinsoosragebladeradiant.png"
+    },
+    {
+      "id": "DA_HandOfJusticeRadiant",
+      "name": "Radiant Hand of Justice",
+      "category": "radiant",
+      "icon": "/assets/tft/items/da_handofjusticeradiant.png"
+    },
+    {
+      "id": "DA_HextechGunbladeRadiant",
+      "name": "Radiant Hextech Gunblade",
+      "category": "radiant",
+      "icon": "/assets/tft/items/da_hextechgunbladeradiant.png"
+    },
+    {
+      "id": "DA_InfinityEdgeRadiant",
+      "name": "Radiant Infinity Edge",
+      "category": "radiant",
+      "icon": "/assets/tft/items/da_infinityedgeradiant.png"
+    },
+    {
+      "id": "DA_IonicSparkRadiant",
+      "name": "Radiant Ionic Spark",
+      "category": "radiant",
+      "icon": "/assets/tft/items/da_ionicsparkradiant.png"
+    },
+    {
+      "id": "DA_JeweledGauntletRadiant",
+      "name": "Radiant Jeweled Gauntlet",
+      "category": "radiant",
+      "icon": "/assets/tft/items/da_jeweledgauntletradiant.png"
+    },
+    {
+      "id": "DA_KrakensFury_Radiant",
+      "name": "Radiant Kraken's Fury",
+      "category": "radiant",
+      "icon": "/assets/tft/items/da_krakensfury_radiant.png"
+    },
+    {
+      "id": "DA_LastWhisperRadiant",
+      "name": "Radiant Last Whisper",
+      "category": "radiant",
+      "icon": "/assets/tft/items/da_lastwhisperradiant.png"
+    },
+    {
+      "id": "DA_MorellonomiconRadiant",
+      "name": "Radiant Morellonomicon",
+      "category": "radiant",
+      "icon": "/assets/tft/items/da_morellonomiconradiant.png"
+    },
+    {
+      "id": "DA_NashorsToothRadiant",
+      "name": "Radiant Nashor's Tooth",
+      "category": "radiant",
+      "icon": "/assets/tft/items/da_nashorstoothradiant.png"
+    },
+    {
+      "id": "DA_ProtectorsVowRadiant",
+      "name": "Radiant Protector's Vow",
+      "category": "radiant",
+      "icon": "/assets/tft/items/da_protectorsvowradiant.png"
+    },
+    {
+      "id": "DA_QuicksilverRadiant",
+      "name": "Radiant Quicksilver",
+      "category": "radiant",
+      "icon": "/assets/tft/items/da_quicksilverradiant.png"
+    },
+    {
+      "id": "DA_RabadonsDeathcap_Radiant",
+      "name": "Radiant Rabadon's Deathcap",
+      "category": "radiant",
+      "icon": "/assets/tft/items/da_rabadonsdeathcap_radiant.png"
+    },
+    {
+      "id": "DA_RedBuffRadiant",
+      "name": "Radiant Red Buff",
+      "category": "radiant",
+      "icon": "/assets/tft/items/da_redbuffradiant.png"
+    },
+    {
+      "id": "DA_SpearOfShojinRadiant",
+      "name": "Radiant Spear of Shojin",
+      "category": "radiant",
+      "icon": "/assets/tft/items/da_spearofshojinradiant.png"
+    },
+    {
+      "id": "DA_SpiritVisage_Radiant",
+      "name": "Radiant Spirit Visage",
+      "category": "radiant",
+      "icon": "/assets/tft/items/da_spiritvisage_radiant.png"
+    },
+    {
+      "id": "DA_SteadfastHeartRadiant",
+      "name": "Radiant Steadfast Heart",
+      "category": "radiant",
+      "icon": "/assets/tft/items/da_steadfastheartradiant.png"
+    },
+    {
+      "id": "DA_SteraksGageRadiant",
+      "name": "Radiant Sterak's Gage",
+      "category": "radiant",
+      "icon": "/assets/tft/items/da_steraksgageradiant.png"
+    },
+    {
+      "id": "DA_StrikersFlailRadiant",
+      "name": "Radiant Striker's Flail",
+      "category": "radiant",
+      "icon": "/assets/tft/items/da_strikersflailradiant.png"
+    },
+    {
+      "id": "DA_SunfireCape_Radiant",
+      "name": "Radiant Sunfire Cape",
+      "category": "radiant",
+      "icon": "/assets/tft/items/da_sunfirecape_radiant.png"
+    },
+    {
+      "id": "DA_ThiefsGlovesRadiant",
+      "name": "Radiant Thief's Gloves",
+      "category": "radiant",
+      "icon": "/assets/tft/items/da_thiefsglovesradiant.png"
+    },
+    {
+      "id": "DA_TitansResolve_Radiant",
+      "name": "Radiant Titan's Resolve",
+      "category": "radiant",
+      "icon": "/assets/tft/items/da_titansresolve_radiant.png"
+    },
+    {
+      "id": "DA_VoidStaffRadiant",
+      "name": "Radiant Void Staff",
+      "category": "radiant",
+      "icon": "/assets/tft/items/da_voidstaffradiant.png"
+    },
+    {
+      "id": "DA_WarmogsArmorRadiant",
+      "name": "Radiant Warmog's Armor",
+      "category": "radiant",
+      "icon": "/assets/tft/items/da_warmogsarmorradiant.png"
+    },
+    {
+      "id": "DA_RanduinsOmen",
+      "name": "Randuin's Omen",
+      "category": "completed",
+      "icon": "/assets/tft/items/da_randuinsomen.png"
+    },
+    {
+      "id": "DA_Artifact_RapidFireCannon",
+      "name": "Rapid Firecannon",
+      "category": "artifact",
+      "icon": "/assets/tft/items/da_artifact_rapidfirecannon.png"
+    },
+    {
+      "id": "DA_Component_RecurveBow",
+      "name": "Recurve Bow",
+      "category": "component",
+      "icon": "/assets/tft/items/da_component_recurvebow.png"
+    },
+    {
+      "id": "DA_RedBuff",
+      "name": "Red Buff",
+      "category": "completed",
+      "icon": "/assets/tft/items/da_redbuff.png"
+    },
+    {
+      "id": "DA_Renegade19_Emblem",
+      "name": "Renegade Emblem",
+      "category": "emblem",
+      "icon": "/assets/tft/items/da_renegade19_emblem.png"
+    },
+    {
+      "id": "DA_DemonVision19_Emblem",
+      "name": "Rock Emblem",
+      "category": "emblem",
+      "icon": "/assets/tft/items/da_demonvision19_emblem.png"
+    },
+    {
+      "id": "DA_Heavenscale19_HeavenlyPrayer",
+      "name": "Scroll of Heavenly Prayer",
+      "category": "special",
+      "icon": "/assets/tft/items/da_heavenscale19_heavenlyprayer.png"
+    },
+    {
+      "id": "DA_Heavenscale19_DangerousItem",
+      "name": "Scroll of The Beast",
+      "category": "special",
+      "icon": "/assets/tft/items/da_heavenscale19_dangerousitem.png"
+    },
+    {
+      "id": "DA_Artifact_SeekersArmguard",
+      "name": "Seeker's Armguard",
+      "category": "artifact",
+      "icon": "/assets/tft/items/da_artifact_seekersarmguard.png"
+    },
+    {
+      "id": "DA_Artifact_SilvermereDawn",
+      "name": "Silvermere Dawn",
+      "category": "artifact",
+      "icon": "/assets/tft/items/da_artifact_silvermeredawn.png"
+    },
+    {
+      "id": "DA_Mosher19_Emblem",
+      "name": "Slayer Emblem",
+      "category": "emblem",
+      "icon": "/assets/tft/items/da_mosher19_emblem.png"
+    },
+    {
+      "id": "DA_IonicSpark19_LesserEncore",
+      "name": "Small Encore",
+      "category": "special",
+      "icon": "/assets/tft/items/da_ionicspark19_lesserencore.png"
+    },
+    {
+      "id": "DA_Component_SparringGloves",
+      "name": "Sparring Gloves",
+      "category": "component",
+      "icon": "/assets/tft/items/da_component_sparringgloves.png"
+    },
+    {
+      "id": "DA_Component_Spatula",
+      "name": "Spatula",
+      "category": "component",
+      "icon": "/assets/tft/items/da_component_spatula.png"
+    },
+    {
+      "id": "DA_SpearOfShojin",
+      "name": "Spear of Shojin",
+      "category": "completed",
+      "icon": "/assets/tft/items/da_spearofshojin.png"
+    },
+    {
+      "id": "DA_SpiritVisage",
+      "name": "Spirit Visage",
+      "category": "completed",
+      "icon": "/assets/tft/items/da_spiritvisage.png"
+    },
+    {
+      "id": "DA_Artifact_StatikkShiv",
+      "name": "Statikk Shiv",
+      "category": "artifact",
+      "icon": "/assets/tft/items/da_artifact_statikkshiv.png"
+    },
+    {
+      "id": "DA_SteadfastHeart",
+      "name": "Steadfast Heart",
+      "category": "completed",
+      "icon": "/assets/tft/items/da_steadfastheart.png"
+    },
+    {
+      "id": "DA_SteraksGage",
+      "name": "Sterak's Gage",
+      "category": "completed",
+      "icon": "/assets/tft/items/da_steraksgage.png"
+    },
+    {
+      "id": "DA_StrikersFlail",
+      "name": "Striker's Flail",
+      "category": "completed",
+      "icon": "/assets/tft/items/da_strikersflail.png"
+    },
+    {
+      "id": "DA_SunfireCape",
+      "name": "Sunfire Cape",
+      "category": "completed",
+      "icon": "/assets/tft/items/da_sunfirecape.png"
+    },
+    {
+      "id": "DA_Swiftstriker19_Emblem",
+      "name": "Swiftstriker Emblem",
+      "category": "emblem",
+      "icon": "/assets/tft/items/da_swiftstriker19_emblem.png"
+    },
+    {
+      "id": "DA_TacticiansCape",
+      "name": "Tactician's Cape",
+      "category": "completed",
+      "icon": "/assets/tft/items/da_tacticianscape.png"
+    },
+    {
+      "id": "DA_TacticiansCrown",
+      "name": "Tacticians Crown",
+      "category": "completed",
+      "icon": "/assets/tft/items/da_tacticianscrown.png"
+    },
+    {
+      "id": "DA_TacticiansShield",
+      "name": "Tacticians Shield",
+      "category": "completed",
+      "icon": "/assets/tft/items/da_tacticiansshield.png"
+    },
+    {
+      "id": "DA_Item_Artifact_TalismanOfAscension",
+      "name": "Talisman of Ascension",
+      "category": "artifact",
+      "icon": "/assets/tft/items/da_item_artifact_talismanofascension.png"
+    },
+    {
+      "id": "DA_Component_TearOfTheGoddess",
+      "name": "Tear Of The Goddess",
+      "category": "component",
+      "icon": "/assets/tft/items/da_component_tearofthegoddess.png"
+    },
+    {
+      "id": "DA_Artifact_TheIndomitable",
+      "name": "The Indomitable",
+      "category": "artifact",
+      "icon": "/assets/tft/items/da_artifact_theindomitable.png"
+    },
+    {
+      "id": "DA_ThiefsGloves",
+      "name": "Thief's Gloves",
+      "category": "completed",
+      "icon": "/assets/tft/items/da_thiefsgloves.png"
+    },
+    {
+      "id": "DA_TitansResolve",
+      "name": "Titan's Resolve",
+      "category": "completed",
+      "icon": "/assets/tft/items/da_titansresolve.png"
+    },
+    {
+      "id": "DA_Artifact_TitanicHydra",
+      "name": "Titanic Hydra",
+      "category": "artifact",
+      "icon": "/assets/tft/items/da_artifact_titanichydra.png"
+    },
+    {
+      "id": "DA_TrueDamage19_Emblem",
+      "name": "True Damage Emblem",
+      "category": "emblem",
+      "icon": "/assets/tft/items/da_truedamage19_emblem.png"
+    },
+    {
+      "id": "DA_TrueDamage19_PrismaticQuestItem",
+      "name": "True Damage Prismatic Quest",
+      "category": "special",
+      "icon": "/assets/tft/items/da_truedamage19_prismaticquestitem.png"
+    },
+    {
+      "id": "DA_Artifact_VoidGauntlet",
+      "name": "Void Gauntlet",
+      "category": "artifact",
+      "icon": "/assets/tft/items/da_artifact_voidgauntlet.png"
+    },
+    {
+      "id": "DA_VoidStaff",
+      "name": "Void Staff",
+      "category": "completed",
+      "icon": "/assets/tft/items/da_voidstaff.png"
+    },
+    {
+      "id": "DA_WarmogsArmor",
+      "name": "Warmog's Armor",
+      "category": "completed",
+      "icon": "/assets/tft/items/da_warmogsarmor.png"
+    },
+    {
+      "id": "DA_Artifact_WitsEnd",
+      "name": "Wit's End",
+      "category": "artifact",
+      "icon": "/assets/tft/items/da_artifact_witsend.png"
+    },
+    {
+      "id": "DA_ZekesHerald",
+      "name": "Zeke's Herald",
+      "category": "completed",
+      "icon": "/assets/tft/items/da_zekesherald.png"
+    },
+    {
+      "id": "DA_Artifact_ZhonyasParadox",
+      "name": "Zhonya's Paradox",
+      "category": "artifact",
+      "icon": "/assets/tft/items/da_artifact_zhonyasparadox.png"
+    },
+    {
+      "id": "DA_ZZRotPortal",
+      "name": "Zz'Rot Portal",
+      "category": "completed",
+      "icon": "/assets/tft/items/da_zzrotportal.png"
+    }
+  ],
+  "augments": [
+    {
+      "id": "DA_ThreeFourTime",
+      "name": "3/4 Time",
+      "icon": "/assets/tft/augments/da_threefourtime.png"
+    },
+    {
+      "id": "DA_FourFourTime",
+      "name": "4/4 Time",
+      "icon": "/assets/tft/augments/da_fourfourtime.png"
+    },
+    {
+      "id": "DA_AdvancedLoan",
+      "name": "Advanced Loan",
+      "icon": "/assets/tft/augments/da_advancedloan.png"
+    },
+    {
+      "id": "DA_AdvancedLoanPlus",
+      "name": "Advanced Loan+",
+      "icon": "/assets/tft/augments/da_advancedloanplus.png"
+    },
+    {
+      "id": "DA_19_AimHigh",
+      "name": "Aim High",
+      "icon": "/assets/tft/augments/da_19_aimhigh.png"
+    },
+    {
+      "id": "DA_AllThatShimmers",
+      "name": "All That Shimmers",
+      "icon": "/assets/tft/augments/da_allthatshimmers.png"
+    },
+    {
+      "id": "DA_AllThatShimmers+",
+      "name": "All That Shimmers+",
+      "icon": "/assets/tft/augments/da_allthatshimmers_plus.png"
+    },
+    {
+      "id": "DA_ArcaneViktory",
+      "name": "Arcane Viktor-y",
+      "icon": "/assets/tft/augments/da_arcaneviktory.png"
+    },
+    {
+      "id": "DA_19_ArcanistCirclet",
+      "name": "Arcanist Circlet",
+      "icon": "/assets/tft/augments/da_19_arcanistcirclet.png"
+    },
+    {
+      "id": "DA_19_ArcanistCrown",
+      "name": "Arcanist Crown",
+      "icon": "/assets/tft/augments/da_19_arcanistcrown.png"
+    },
+    {
+      "id": "DA_ArmedAndGenerous",
+      "name": "Armed and Generous",
+      "icon": "/assets/tft/augments/da_armedandgenerous.png"
+    },
+    {
+      "id": "DA_ArmorStand",
+      "name": "Armor Stand",
+      "icon": "/assets/tft/augments/da_armorstand.png"
+    },
+    {
+      "id": "DA_Ascension",
+      "name": "Ascension",
+      "icon": "/assets/tft/augments/da_ascension.png"
+    },
+    {
+      "id": "DA_AugmentedPower",
+      "name": "Augmented Power",
+      "icon": "/assets/tft/augments/da_augmentedpower.png"
+    },
+    {
+      "id": "DA_Olaf19_HeroAugment",
+      "name": "Axe Crescendo",
+      "icon": "/assets/tft/augments/da_olaf19_heroaugment.png"
+    },
+    {
+      "id": "DA_BacklineBlueprint",
+      "name": "Backline Blueprint",
+      "icon": "/assets/tft/augments/da_backlineblueprint.png"
+    },
+    {
+      "id": "DA_BackupBows",
+      "name": "Backup Bows",
+      "icon": "/assets/tft/augments/da_backupbows.png"
+    },
+    {
+      "id": "DA_BandOfThieves",
+      "name": "Band of Thieves",
+      "icon": "/assets/tft/augments/da_bandofthieves.png"
+    },
+    {
+      "id": "DA_BandOfThievesII",
+      "name": "Band of Thieves II",
+      "icon": "/assets/tft/augments/da_bandofthievesii.png"
+    },
+    {
+      "id": "DA_BandOfThievesIIPlus",
+      "name": "Band of Thieves II+",
+      "icon": "/assets/tft/augments/da_bandofthievesiiplus.png"
+    },
+    {
+      "id": "DA_BandOfThievesIIPlusPlus",
+      "name": "Band of Thieves II++",
+      "icon": "/assets/tft/augments/da_bandofthievesiiplusplus.png"
+    },
+    {
+      "id": "DA_BaronsLair",
+      "name": "Baron's Lair",
+      "icon": "/assets/tft/augments/da_baronslair.png"
+    },
+    {
+      "id": "DA_BattleOfTheBands",
+      "name": "Battle of the Bands",
+      "icon": "/assets/tft/augments/da_battleofthebands.png"
+    },
+    {
+      "id": "DA_19_OceanSongCirclet",
+      "name": "Beach Pop Circlet",
+      "icon": "/assets/tft/augments/da_19_oceansongcirclet.png"
+    },
+    {
+      "id": "DA_19_OceanSongCrown",
+      "name": "Beach Pop Crown",
+      "icon": "/assets/tft/augments/da_19_oceansongcrown.png"
+    },
+    {
+      "id": "DA_BeltOverflow",
+      "name": "Belt Overflow",
+      "icon": "/assets/tft/augments/da_beltoverflow.png"
+    },
+    {
+      "id": "DA_BeltSmith1",
+      "name": "Beltsmith",
+      "icon": "/assets/tft/augments/da_beltsmith1.png"
+    },
+    {
+      "id": "DA_BeltSmith2",
+      "name": "Beltsmith II",
+      "icon": "/assets/tft/augments/da_beltsmith2.png"
+    },
+    {
+      "id": "DA_BigGrabBag",
+      "name": "Big Grab Bag",
+      "icon": "/assets/tft/augments/da_biggrabbag.png"
+    },
+    {
+      "id": "DA_Augment19_Heartsteel_BigSolo",
+      "name": "Big Solo",
+      "icon": "/assets/tft/augments/da_augment19_heartsteel_bigsolo.png"
+    },
+    {
+      "id": "DA_BirthdayPresent",
+      "name": "Birthday Present",
+      "icon": "/assets/tft/augments/da_birthdaypresent.png"
+    },
+    {
+      "id": "DA_BirthdayReunion",
+      "name": "Birthday Reunion",
+      "icon": "/assets/tft/augments/da_birthdayreunion.png"
+    },
+    {
+      "id": "DA_Elise19_HeroAugment",
+      "name": "Bite Marks",
+      "icon": "/assets/tft/augments/da_elise19_heroaugment.png"
+    },
+    {
+      "id": "DA_VIPAccess",
+      "name": "Blind Box",
+      "icon": "/assets/tft/augments/da_vipaccess.png"
+    },
+    {
+      "id": "DA_VIPAccessII",
+      "name": "Blind Box II",
+      "icon": "/assets/tft/augments/da_vipaccessii.png"
+    },
+    {
+      "id": "DA_BodyguardTraining",
+      "name": "Bodyguard Training",
+      "icon": "/assets/tft/augments/da_bodyguardtraining.png"
+    },
+    {
+      "id": "DA_BonusGift",
+      "name": "Bonus Gifts",
+      "icon": "/assets/tft/augments/da_bonusgift.png"
+    },
+    {
+      "id": "DA_BonusGiftPlus",
+      "name": "Bonus Gifts+",
+      "icon": "/assets/tft/augments/da_bonusgiftplus.png"
+    },
+    {
+      "id": "DA_BoosterBox",
+      "name": "Booster Box",
+      "icon": "/assets/tft/augments/da_boosterbox.png"
+    },
+    {
+      "id": "DA_BoosterPack",
+      "name": "Booster Pack",
+      "icon": "/assets/tft/augments/da_boosterpack.png"
+    },
+    {
+      "id": "DA_BoosterPackPlus",
+      "name": "Booster Pack+",
+      "icon": "/assets/tft/augments/da_boosterpackplus.png"
+    },
+    {
+      "id": "DA_BoosterPackPlusPlus",
+      "name": "Booster Pack++",
+      "icon": "/assets/tft/augments/da_boosterpackplusplus.png"
+    },
+    {
+      "id": "DA_BoxingLessons",
+      "name": "Boxing Lessons",
+      "icon": "/assets/tft/augments/da_boxinglessons.png"
+    },
+    {
+      "id": "DA_BranchingOut",
+      "name": "Branching Out",
+      "icon": "/assets/tft/augments/da_branchingout.png"
+    },
+    {
+      "id": "DA_BranchingOutPlus",
+      "name": "Branching Out+",
+      "icon": "/assets/tft/augments/da_branchingoutplus.png"
+    },
+    {
+      "id": "DA_BuildABud",
+      "name": "Build A Bud",
+      "icon": "/assets/tft/augments/da_buildabud.png"
+    },
+    {
+      "id": "DA_BundleOShrooms",
+      "name": "Bundle o' Shrooms II",
+      "icon": "/assets/tft/augments/da_bundleoshrooms.png"
+    },
+    {
+      "id": "DA_BuriedTreasuresIII",
+      "name": "Buried Treasures III",
+      "icon": "/assets/tft/augments/da_buriedtreasuresiii.png"
+    },
+    {
+      "id": "DA_CalculatedLoss",
+      "name": "Calculated Loss",
+      "icon": "/assets/tft/augments/da_calculatedloss.png"
+    },
+    {
+      "id": "DA_CallToChaos",
+      "name": "Call To Chaos",
+      "icon": "/assets/tft/augments/da_calltochaos.png"
+    },
+    {
+      "id": "DA_CalledShot",
+      "name": "Called Shot",
+      "icon": "/assets/tft/augments/da_calledshot.png"
+    },
+    {
+      "id": "DA_CapitalGainsI",
+      "name": "Capital Gains",
+      "icon": "/assets/tft/augments/da_capitalgainsi.png"
+    },
+    {
+      "id": "DA_CapitalGainsII",
+      "name": "Capital Gains II",
+      "icon": "/assets/tft/augments/da_capitalgainsii.png"
+    },
+    {
+      "id": "DA_CaretakersAlly",
+      "name": "Caretaker's Ally",
+      "icon": "/assets/tft/augments/da_caretakersally.png"
+    },
+    {
+      "id": "DA_CaretakersFavor",
+      "name": "Caretaker's Favor",
+      "icon": "/assets/tft/augments/da_caretakersfavor.png"
+    },
+    {
+      "id": "DA_CarveAPath",
+      "name": "Carve a Path",
+      "icon": "/assets/tft/augments/da_carveapath.png"
+    },
+    {
+      "id": "DA_CasterApprentice",
+      "name": "Caster Apprentice",
+      "icon": "/assets/tft/augments/da_casterapprentice.png"
+    },
+    {
+      "id": "DA_CelestialBlessingI",
+      "name": "Celestial Blessing",
+      "icon": "/assets/tft/augments/da_celestialblessingi.png"
+    },
+    {
+      "id": "DA_CelestialBlessingII",
+      "name": "Celestial Blessing II",
+      "icon": "/assets/tft/augments/da_celestialblessingii.png"
+    },
+    {
+      "id": "DA_CelestialBlessingIII",
+      "name": "Celestial Blessing III",
+      "icon": "/assets/tft/augments/da_celestialblessingiii.png"
+    },
+    {
+      "id": "DA_ChaliceOfPowerAugment",
+      "name": "Chalice of Power",
+      "icon": "/assets/tft/augments/da_chaliceofpoweraugment.png"
+    },
+    {
+      "id": "DA_ChampDelivery",
+      "name": "Champ Delivery",
+      "icon": "/assets/tft/augments/da_champdelivery.png"
+    },
+    {
+      "id": "DA_ChampDeliveryPlus",
+      "name": "Champ Delivery+",
+      "icon": "/assets/tft/augments/da_champdeliveryplus.png"
+    },
+    {
+      "id": "DA_ChampDeliveryPlusPlus",
+      "name": "Champ Delivery++",
+      "icon": "/assets/tft/augments/da_champdeliveryplusplus.png"
+    },
+    {
+      "id": "DA_ChampionAirdrop",
+      "name": "Champion Airdrop",
+      "icon": "/assets/tft/augments/da_championairdrop.png"
+    },
+    {
+      "id": "DA_CheatCode",
+      "name": "Cheat Code",
+      "icon": "/assets/tft/augments/da_cheatcode.png"
+    },
+    {
+      "id": "DA_CheatCodeGold",
+      "name": "Cheat Code II",
+      "icon": "/assets/tft/augments/da_cheatcodegold.png"
+    },
+    {
+      "id": "DA_CheatCodePrismatic",
+      "name": "Cheat Code III",
+      "icon": "/assets/tft/augments/da_cheatcodeprismatic.png"
+    },
+    {
+      "id": "DA_19_ChoreographerCirclet",
+      "name": "Choreographer Circlet",
+      "icon": "/assets/tft/augments/da_19_choreographercirclet.png"
+    },
+    {
+      "id": "DA_19_ChoreographerCrown",
+      "name": "Choreographer Crown",
+      "icon": "/assets/tft/augments/da_19_choreographercrown.png"
+    },
+    {
+      "id": "DA_19_VirtuososCirclet",
+      "name": "Classical Circlet",
+      "icon": "/assets/tft/augments/da_19_virtuososcirclet.png"
+    },
+    {
+      "id": "DA_19_VirtuososCrown",
+      "name": "Classical Crown",
+      "icon": "/assets/tft/augments/da_19_virtuososcrown.png"
+    },
+    {
+      "id": "DA_ClearMind",
+      "name": "Clear Mind",
+      "icon": "/assets/tft/augments/da_clearmind.png"
+    },
+    {
+      "id": "DA_Cloning",
+      "name": "Cloning",
+      "icon": "/assets/tft/augments/da_cloning.png"
+    },
+    {
+      "id": "DA_ClutteredMind",
+      "name": "Cluttered Mind",
+      "icon": "/assets/tft/augments/da_clutteredmind.png"
+    },
+    {
+      "id": "DA_CognitiveOverload",
+      "name": "Cognitive Overload",
+      "icon": "/assets/tft/augments/da_cognitiveoverload.png"
+    },
+    {
+      "id": "DA_ComebackStory",
+      "name": "Comeback Story",
+      "icon": "/assets/tft/augments/da_comebackstory.png"
+    },
+    {
+      "id": "DA_CommerceCore",
+      "name": "Commerce Core",
+      "icon": "/assets/tft/augments/da_commercecore.png"
+    },
+    {
+      "id": "DA_ComponentQuest",
+      "name": "Component Quest",
+      "icon": "/assets/tft/augments/da_componentquest.png"
+    },
+    {
+      "id": "DA_ConstructACompanion",
+      "name": "Construct a Companion",
+      "icon": "/assets/tft/augments/da_constructacompanion.png"
+    },
+    {
+      "id": "DA_CookingPot",
+      "name": "Cooking Pot",
+      "icon": "/assets/tft/augments/da_cookingpot.png"
+    },
+    {
+      "id": "DA_Corrosion",
+      "name": "Corrosion",
+      "icon": "/assets/tft/augments/da_corrosion.png"
+    },
+    {
+      "id": "DA_CraftedCrafting",
+      "name": "Crafted Crafting",
+      "icon": "/assets/tft/augments/da_craftedcrafting.png"
+    },
+    {
+      "id": "DA_CritQuintessence",
+      "name": "Crit Rune+",
+      "icon": "/assets/tft/augments/da_critquintessence.png"
+    },
+    {
+      "id": "DA_CryMeARiver",
+      "name": "Cry Me A River",
+      "icon": "/assets/tft/augments/da_crymeariver.png"
+    },
+    {
+      "id": "DA_CursedCrown",
+      "name": "Cursed Crown",
+      "icon": "/assets/tft/augments/da_cursedcrown.png"
+    },
+    {
+      "id": "DA_CyberneticImplants_Gold",
+      "name": "Cybernetic Implants",
+      "icon": "/assets/tft/augments/da_cyberneticimplants_gold.png"
+    },
+    {
+      "id": "DA_CyberneticUplink_Gold",
+      "name": "Cybernetic Uplink",
+      "icon": "/assets/tft/augments/da_cyberneticuplink_gold.png"
+    },
+    {
+      "id": "DA_Choreographer19_DanceParty",
+      "name": "Dance Party",
+      "icon": "/assets/tft/augments/da_choreographer19_danceparty.png"
+    },
+    {
+      "id": "DA_Lillia19_HeroAugment",
+      "name": "Dancin' n' Prancin'",
+      "icon": "/assets/tft/augments/da_lillia19_heroaugment.png"
+    },
+    {
+      "id": "DA_DeadlierBlades",
+      "name": "Deadlier Blades",
+      "icon": "/assets/tft/augments/da_deadlierblades.png"
+    },
+    {
+      "id": "DA_DeadlierCaps",
+      "name": "Deadlier Caps",
+      "icon": "/assets/tft/augments/da_deadliercaps.png"
+    },
+    {
+      "id": "DA_Swiftstriker19_DeathByAThousandCuts",
+      "name": "Death by a Thousand Cuts",
+      "icon": "/assets/tft/augments/da_swiftstriker19_deathbyathousandcuts.png"
+    },
+    {
+      "id": "DA_DemonVision19_Deathbringer",
+      "name": "Deathbringer",
+      "icon": "/assets/tft/augments/da_demonvision19_deathbringer.png"
+    },
+    {
+      "id": "DA_Jazz19_DigOnThis",
+      "name": "Dig on This",
+      "icon": "/assets/tft/augments/da_jazz19_digonthis.png"
+    },
+    {
+      "id": "DA_DoubleTrouble",
+      "name": "Double Trouble",
+      "icon": "/assets/tft/augments/da_doubletrouble.png"
+    },
+    {
+      "id": "DA_Dummify",
+      "name": "Dummify",
+      "icon": "/assets/tft/augments/da_dummify.png"
+    },
+    {
+      "id": "DA_DuoQueue",
+      "name": "Duo Queue",
+      "icon": "/assets/tft/augments/da_duoqueue.png"
+    },
+    {
+      "id": "DA_DuplicatorDeal",
+      "name": "Duplicator Deal",
+      "icon": "/assets/tft/augments/da_duplicatordeal.png"
+    },
+    {
+      "id": "DA_EarlyLearnings",
+      "name": "Early Learnings",
+      "icon": "/assets/tft/augments/da_earlylearnings.png"
+    },
+    {
+      "id": "DA_ElectrochargeI",
+      "name": "Electrocharge",
+      "icon": "/assets/tft/augments/da_electrochargei.png"
+    },
+    {
+      "id": "DA_ElectrochargeII",
+      "name": "Electrocharge II",
+      "icon": "/assets/tft/augments/da_electrochargeii.png"
+    },
+    {
+      "id": "DA_EpicRolldown",
+      "name": "Epic Rolldown",
+      "icon": "/assets/tft/augments/da_epicrolldown.png"
+    },
+    {
+      "id": "DA_Epoch",
+      "name": "Epoch",
+      "icon": "/assets/tft/augments/da_epoch.png"
+    },
+    {
+      "id": "DA_EpochPlus",
+      "name": "Epoch+",
+      "icon": "/assets/tft/augments/da_epochplus.png"
+    },
+    {
+      "id": "DA_ThatsThatEspresso",
+      "name": "Espresso",
+      "icon": "/assets/tft/augments/da_thatsthatespresso.png"
+    },
+    {
+      "id": "DA_ExclusiveCustomization",
+      "name": "Exclusive Customization",
+      "icon": "/assets/tft/augments/da_exclusivecustomization.png"
+    },
+    {
+      "id": "DA_ExpectedUnexpectedness",
+      "name": "Expected Unexpectedness",
+      "icon": "/assets/tft/augments/da_expectedunexpectedness.png"
+    },
+    {
+      "id": "DA_Expedition",
+      "name": "Expedition",
+      "icon": "/assets/tft/augments/da_expedition.png"
+    },
+    {
+      "id": "DA_ExtraBuckles",
+      "name": "Extra Buckles",
+      "icon": "/assets/tft/augments/da_extrabuckles.png"
+    },
+    {
+      "id": "DA_FeelingLucky",
+      "name": "Feeling Lucky+",
+      "icon": "/assets/tft/augments/da_feelinglucky.png"
+    },
+    {
+      "id": "DA_FighterApprentice",
+      "name": "Fighter Apprentice",
+      "icon": "/assets/tft/augments/da_fighterapprentice.png"
+    },
+    {
+      "id": "DA_FighterFlight",
+      "name": "Fighter Flight",
+      "icon": "/assets/tft/augments/da_fighterflight.png"
+    },
+    {
+      "id": "DA_FighterFlightII",
+      "name": "Fighter Flight II",
+      "icon": "/assets/tft/augments/da_fighterflightii.png"
+    },
+    {
+      "id": "DA_FindYourCenter",
+      "name": "Find Your Center",
+      "icon": "/assets/tft/augments/da_findyourcenter.png"
+    },
+    {
+      "id": "DA_Flexible",
+      "name": "Flexible",
+      "icon": "/assets/tft/augments/da_flexible.png"
+    },
+    {
+      "id": "DA_FlowingTears",
+      "name": "Flowing Tears",
+      "icon": "/assets/tft/augments/da_flowingtears.png"
+    },
+    {
+      "id": "DA_FocusedFire",
+      "name": "Focused Fire",
+      "icon": "/assets/tft/augments/da_focusedfire.png"
+    },
+    {
+      "id": "DA_IonicSpark19_ForeverBurningBrighter",
+      "name": "Forever Burning Brighter",
+      "icon": "/assets/tft/augments/da_ionicspark19_foreverburningbrighter.png"
+    },
+    {
+      "id": "DA_ForgeAFriend",
+      "name": "Forge A Friend",
+      "icon": "/assets/tft/augments/da_forgeafriend.png"
+    },
+    {
+      "id": "DA_ForgedInStrength",
+      "name": "Forged In Strength",
+      "icon": "/assets/tft/augments/da_forgedinstrength.png"
+    },
+    {
+      "id": "DA_18_FOURcing",
+      "name": "FOURcing",
+      "icon": "/assets/tft/augments/da_18_fourcing.png"
+    },
+    {
+      "id": "DA_FrontlineFoundation",
+      "name": "Frontline Foundation",
+      "icon": "/assets/tft/augments/da_frontlinefoundation.png"
+    },
+    {
+      "id": "DA_FutureFocused",
+      "name": "Future Focused",
+      "icon": "/assets/tft/augments/da_futurefocused.png"
+    },
+    {
+      "id": "DA_Pentakill19_GatheringStorm",
+      "name": "Gathering Storm",
+      "icon": "/assets/tft/augments/da_pentakill19_gatheringstorm.png"
+    },
+    {
+      "id": "DA_GiantAndMighty",
+      "name": "Giant and Mighty",
+      "icon": "/assets/tft/augments/da_giantandmighty.png"
+    },
+    {
+      "id": "DA_GildedSteel",
+      "name": "Gilded Steel",
+      "icon": "/assets/tft/augments/da_gildedsteel.png"
+    },
+    {
+      "id": "DA_GlassCannon_Silver",
+      "name": "Glass Cannon",
+      "icon": "/assets/tft/augments/da_glasscannon_silver.png"
+    },
+    {
+      "id": "DA_GlassCannon_Gold",
+      "name": "Glass Cannon II",
+      "icon": "/assets/tft/augments/da_glasscannon_gold.png"
+    },
+    {
+      "id": "DA_GoldDestiny",
+      "name": "Gold Destiny",
+      "icon": "/assets/tft/augments/da_golddestiny.png"
+    },
+    {
+      "id": "DA_GoldDestinyPlus",
+      "name": "Gold Destiny+",
+      "icon": "/assets/tft/augments/da_golddestinyplus.png"
+    },
+    {
+      "id": "DA_GoldenGamble",
+      "name": "Golden Gamble",
+      "icon": "/assets/tft/augments/da_goldengamble.png"
+    },
+    {
+      "id": "DA_GoldenGamblePlus",
+      "name": "Golden Gamble+",
+      "icon": "/assets/tft/augments/da_goldengambleplus.png"
+    },
+    {
+      "id": "DA_GoldenGamblePlusPlus",
+      "name": "Golden Gamble++",
+      "icon": "/assets/tft/augments/da_goldengambleplusplus.png"
+    },
+    {
+      "id": "DA_GoodForSomethingI",
+      "name": "Good For Something",
+      "icon": "/assets/tft/augments/da_goodforsomethingi.png"
+    },
+    {
+      "id": "DA_GoodFOURtune",
+      "name": "Good FOURtune",
+      "icon": "/assets/tft/augments/da_goodfourtune.png"
+    },
+    {
+      "id": "DA_GroupHugI",
+      "name": "Group Hug",
+      "icon": "/assets/tft/augments/da_grouphugi.png"
+    },
+    {
+      "id": "DA_GroupHugII",
+      "name": "Group Hug II",
+      "icon": "/assets/tft/augments/da_grouphugii.png"
+    },
+    {
+      "id": "DA_HardBargain",
+      "name": "Hard Bargain",
+      "icon": "/assets/tft/augments/da_hardbargain.png"
+    },
+    {
+      "id": "DA_Kennen19_HeroAugment",
+      "name": "He's Electric",
+      "icon": "/assets/tft/augments/da_kennen19_heroaugment.png"
+    },
+    {
+      "id": "DA_HealingOrbsI",
+      "name": "Healing Orbs",
+      "icon": "/assets/tft/augments/da_healingorbsi.png"
+    },
+    {
+      "id": "DA_HealingOrbsII",
+      "name": "Healing Orbs II",
+      "icon": "/assets/tft/augments/da_healingorbsii.png"
+    },
+    {
+      "id": "DA_HeartOfSteel",
+      "name": "Heart of Steel",
+      "icon": "/assets/tft/augments/da_heartofsteel.png"
+    },
+    {
+      "id": "DA_19_HeartsteelCirclet",
+      "name": "Heartsteel Circlet",
+      "icon": "/assets/tft/augments/da_19_heartsteelcirclet.png"
+    },
+    {
+      "id": "DA_19_HeartsteelCrown",
+      "name": "Heartsteel Crown",
+      "icon": "/assets/tft/augments/da_19_heartsteelcrown.png"
+    },
+    {
+      "id": "DA_19_HeartsteelPrismaticTour",
+      "name": "Heartsteel Prismatic Tour",
+      "icon": "/assets/tft/augments/da_19_heartsteelprismatictour.png"
+    },
+    {
+      "id": "DA_19_HeartsteelPrismaticTourPlus",
+      "name": "Heartsteel Prismatic Tour+",
+      "icon": "/assets/tft/augments/da_19_heartsteelprismatictourplus.png"
+    },
+    {
+      "id": "DA_HedgeFund",
+      "name": "Hedge Fund",
+      "icon": "/assets/tft/augments/da_hedgefund.png"
+    },
+    {
+      "id": "DA_HeroicGrabBag",
+      "name": "Heroic Grab Bag",
+      "icon": "/assets/tft/augments/da_heroicgrabbag.png"
+    },
+    {
+      "id": "DA_HeroicGrabBagPlus",
+      "name": "Heroic Grab Bag+",
+      "icon": "/assets/tft/augments/da_heroicgrabbagplus.png"
+    },
+    {
+      "id": "DA_HeroicGrabBagPlusPlus",
+      "name": "Heroic Grab Bag++",
+      "icon": "/assets/tft/augments/da_heroicgrabbagplusplus.png"
+    },
+    {
+      "id": "DA_Renegade19_HighRolling",
+      "name": "High Rolling",
+      "icon": "/assets/tft/augments/da_renegade19_highrolling.png"
+    },
+    {
+      "id": "DA_19_HitmakerCirclet",
+      "name": "Hitmaker Circlet",
+      "icon": "/assets/tft/augments/da_19_hitmakercirclet.png"
+    },
+    {
+      "id": "DA_19_HitmakerCrown",
+      "name": "Hitmaker Crown",
+      "icon": "/assets/tft/augments/da_19_hitmakercrown.png"
+    },
+    {
+      "id": "DA_HoldTheLine",
+      "name": "Hold the Line",
+      "icon": "/assets/tft/augments/da_holdtheline.png"
+    },
+    {
+      "id": "DA_Hustler",
+      "name": "Hustler",
+      "icon": "/assets/tft/augments/da_hustler.png"
+    },
+    {
+      "id": "DA_19_IllBeatsCirclet",
+      "name": "Illbeats Circlet",
+      "icon": "/assets/tft/augments/da_19_illbeatscirclet.png"
+    },
+    {
+      "id": "DA_19_IllBeatsCrown",
+      "name": "Illbeats Crown",
+      "icon": "/assets/tft/augments/da_19_illbeatscrown.png"
+    },
+    {
+      "id": "DA_Classical19_CombatAugment",
+      "name": "Immortalized in Theater",
+      "icon": "/assets/tft/augments/da_classical19_combataugment.png"
+    },
+    {
+      "id": "DA_InfinityProtection",
+      "name": "Infinity Protection",
+      "icon": "/assets/tft/augments/da_infinityprotection.png"
+    },
+    {
+      "id": "DA_InvestedPlus",
+      "name": "Invested+",
+      "icon": "/assets/tft/augments/da_investedplus.png"
+    },
+    {
+      "id": "DA_InvestedPlusPlus",
+      "name": "Invested++",
+      "icon": "/assets/tft/augments/da_investedplusplus.png"
+    },
+    {
+      "id": "DA_InvestmentStrategyI",
+      "name": "Investment Strategy",
+      "icon": "/assets/tft/augments/da_investmentstrategyi.png"
+    },
+    {
+      "id": "DA_InvestmentStrategy",
+      "name": "Investment Strategy II",
+      "icon": "/assets/tft/augments/da_investmentstrategy.png"
+    },
+    {
+      "id": "DA_19_IonicSparkCirclet",
+      "name": "Ionic Spark Circlet",
+      "icon": "/assets/tft/augments/da_19_ionicsparkcirclet.png"
+    },
+    {
+      "id": "DA_19_IonicSparkCrown",
+      "name": "Ionic Spark Crown",
+      "icon": "/assets/tft/augments/da_19_ionicsparkcrown.png"
+    },
+    {
+      "id": "DA_19_IonicSparkPrismaticTour",
+      "name": "Ionic Spark Prismatic Tour",
+      "icon": "/assets/tft/augments/da_19_ionicsparkprismatictour.png"
+    },
+    {
+      "id": "DA_19_IonicSparkPrismaticTourPlus",
+      "name": "Ionic Spark Prismatic Tour+",
+      "icon": "/assets/tft/augments/da_19_ionicsparkprismatictourplus.png"
+    },
+    {
+      "id": "DA_IronAssets",
+      "name": "Iron Assets",
+      "icon": "/assets/tft/augments/da_ironassets.png"
+    },
+    {
+      "id": "DA_ItsMeBaby",
+      "name": "It's Me, Baby",
+      "icon": "/assets/tft/augments/da_itsmebaby.png"
+    },
+    {
+      "id": "DA_ItemGrabBag",
+      "name": "Item Grab Bag",
+      "icon": "/assets/tft/augments/da_itemgrabbag.png"
+    },
+    {
+      "id": "DA_19_JazzCirclet",
+      "name": "Jazz Circlet",
+      "icon": "/assets/tft/augments/da_19_jazzcirclet.png"
+    },
+    {
+      "id": "DA_19_JazzCrown",
+      "name": "Jazz Crown",
+      "icon": "/assets/tft/augments/da_19_jazzcrown.png"
+    },
+    {
+      "id": "DA_JeweledLotus_I",
+      "name": "Jeweled Lotus",
+      "icon": "/assets/tft/augments/da_jeweledlotus_i.png"
+    },
+    {
+      "id": "DA_JeweledLotus_II",
+      "name": "Jeweled Lotus II",
+      "icon": "/assets/tft/augments/da_jeweledlotus_ii.png"
+    },
+    {
+      "id": "DA_19_KDACirclet",
+      "name": "K/DA Circlet",
+      "icon": "/assets/tft/augments/da_19_kdacirclet.png"
+    },
+    {
+      "id": "DA_19_KDACrown",
+      "name": "K/DA Crown",
+      "icon": "/assets/tft/augments/da_19_kdacrown.png"
+    },
+    {
+      "id": "DA_19_KDAPrismaticTour",
+      "name": "K/DA Prismatic Tour",
+      "icon": "/assets/tft/augments/da_19_kdaprismatictour.png"
+    },
+    {
+      "id": "DA_19_KDAPrismaticTourPlus",
+      "name": "K/DA Prismatic Tour+",
+      "icon": "/assets/tft/augments/da_19_kdaprismatictourplus.png"
+    },
+    {
+      "id": "DA_Steamroll",
+      "name": "Keeping Tempo",
+      "icon": "/assets/tft/augments/da_steamroll.png"
+    },
+    {
+      "id": "DA_KickStart",
+      "name": "Kick Start",
+      "icon": "/assets/tft/augments/da_kickstart.png"
+    },
+    {
+      "id": "DA_Kingslayer",
+      "name": "Kingslayer",
+      "icon": "/assets/tft/augments/da_kingslayer.png"
+    },
+    {
+      "id": "DA_KnowledgeDownload",
+      "name": "Knowledge Download",
+      "icon": "/assets/tft/augments/da_knowledgedownload.png"
+    },
+    {
+      "id": "DA_GainGold",
+      "name": "Knowledge Download II",
+      "icon": "/assets/tft/augments/da_gaingold.png"
+    },
+    {
+      "id": "DA_LateGameScaling",
+      "name": "Late Game Scaling",
+      "icon": "/assets/tft/augments/da_lategamescaling.png"
+    },
+    {
+      "id": "DA_LateGameSpecialist",
+      "name": "Late Game Specialist",
+      "icon": "/assets/tft/augments/da_lategamespecialist.png"
+    },
+    {
+      "id": "DA_LatentForge",
+      "name": "Latent Forge",
+      "icon": "/assets/tft/augments/da_latentforge.png"
+    },
+    {
+      "id": "DA_LegionOfThrees",
+      "name": "Legion Of Threes",
+      "icon": "/assets/tft/augments/da_legionofthrees.png"
+    },
+    {
+      "id": "DA_LevelUp",
+      "name": "Level Up!",
+      "icon": "/assets/tft/augments/da_levelup.png"
+    },
+    {
+      "id": "DA_Renekton19_HeroAugment",
+      "name": "Lifeguard on Duty",
+      "icon": "/assets/tft/augments/da_renekton19_heroaugment.png"
+    },
+    {
+      "id": "DA_IonicSpark19_LightUpTheSky",
+      "name": "Light up the Sky",
+      "icon": "/assets/tft/augments/da_ionicspark19_lightupthesky.png"
+    },
+    {
+      "id": "DA_LivingForge",
+      "name": "Living Forge",
+      "icon": "/assets/tft/augments/da_livingforge.png"
+    },
+    {
+      "id": "DA_LuckyGloves",
+      "name": "Lucky Gloves",
+      "icon": "/assets/tft/augments/da_luckygloves.png"
+    },
+    {
+      "id": "DA_LuckyGlovesPlus",
+      "name": "Lucky Gloves+",
+      "icon": "/assets/tft/augments/da_luckyglovesplus.png"
+    },
+    {
+      "id": "DA_LuxurySubscription",
+      "name": "Luxury Subscription",
+      "icon": "/assets/tft/augments/da_luxurysubscription.png"
+    },
+    {
+      "id": "DA_MadScience",
+      "name": "Mad Science",
+      "icon": "/assets/tft/augments/da_madscience.png"
+    },
+    {
+      "id": "DA_MagicRoll",
+      "name": "Magic Roll",
+      "icon": "/assets/tft/augments/da_magicroll.png"
+    },
+    {
+      "id": "DA_MakeshiftArmorI",
+      "name": "Makeshift Armor",
+      "icon": "/assets/tft/augments/da_makeshiftarmori.png"
+    },
+    {
+      "id": "DA_MakeshiftArmorII",
+      "name": "Makeshift Armor II",
+      "icon": "/assets/tft/augments/da_makeshiftarmorii.png"
+    },
+    {
+      "id": "DA_Augment19_Manager_ManagementTrack",
+      "name": "Management Track",
+      "icon": "/assets/tft/augments/da_augment19_manager_managementtrack.png"
+    },
+    {
+      "id": "DA_Augment19_Manager_ManagementTrackPlus",
+      "name": "Management Track+",
+      "icon": "/assets/tft/augments/da_augment19_manager_managementtrackplus.png"
+    },
+    {
+      "id": "DA_MarksmanApprentice",
+      "name": "Marksman Apprentice",
+      "icon": "/assets/tft/augments/da_marksmanapprentice.png"
+    },
+    {
+      "id": "DA_MaxBuild",
+      "name": "Max Build",
+      "icon": "/assets/tft/augments/da_maxbuild.png"
+    },
+    {
+      "id": "DA_Min_Max",
+      "name": "Min-Max",
+      "icon": "/assets/tft/augments/da_min_max.png"
+    },
+    {
+      "id": "DA_MissedConnections",
+      "name": "Missed Connections",
+      "icon": "/assets/tft/augments/da_missedconnections.png"
+    },
+    {
+      "id": "DA_MoneyHungry_NotBroken",
+      "name": "Money Hungry",
+      "icon": "/assets/tft/augments/da_moneyhungry_notbroken.png"
+    },
+    {
+      "id": "DA_MoneyHungryPlus",
+      "name": "Money Hungry+",
+      "icon": "/assets/tft/augments/da_moneyhungryplus.png"
+    },
+    {
+      "id": "DA_MoneyMonsoon",
+      "name": "Money Monsoon",
+      "icon": "/assets/tft/augments/da_moneymonsoon.png"
+    },
+    {
+      "id": "DA_NestingAnvils",
+      "name": "Nesting Anvils",
+      "icon": "/assets/tft/augments/da_nestinganvils.png"
+    },
+    {
+      "id": "DA_NestingAnvilsPlus",
+      "name": "Nesting Anvils+",
+      "icon": "/assets/tft/augments/da_nestinganvilsplus.png"
+    },
+    {
+      "id": "DA_NoScoutNoPivot",
+      "name": "NO SCOUT NO PIVOT",
+      "icon": "/assets/tft/augments/da_noscoutnopivot.png"
+    },
+    {
+      "id": "DA_OneBuffTwoBuff",
+      "name": "One Buff Two Buff",
+      "icon": "/assets/tft/augments/da_onebufftwobuff.png"
+    },
+    {
+      "id": "DA_OneTwosThree",
+      "name": "One Twos Three",
+      "icon": "/assets/tft/augments/da_onetwosthree.png"
+    },
+    {
+      "id": "DA_OneTwoFive",
+      "name": "One, Two, Five!",
+      "icon": "/assets/tft/augments/da_onetwofive.png"
+    },
+    {
+      "id": "DA_IonicSpark19_OurHeartsAligned",
+      "name": "Our Hearts Aligned",
+      "icon": "/assets/tft/augments/da_ionicspark19_ourheartsaligned.png"
+    },
+    {
+      "id": "DA_TrueDamage19_PainIntoPassion",
+      "name": "Pain into Passion",
+      "icon": "/assets/tft/augments/da_truedamage19_painintopassion.png"
+    },
+    {
+      "id": "DA_PandorasBench",
+      "name": "Pandora's Bench",
+      "icon": "/assets/tft/augments/da_pandorasbench.png"
+    },
+    {
+      "id": "DA_PandorasBox",
+      "name": "Pandora's Box",
+      "icon": "/assets/tft/augments/da_pandorasbox.png"
+    },
+    {
+      "id": "DA_PandorasItemsI",
+      "name": "Pandora's Items",
+      "icon": "/assets/tft/augments/da_pandorasitemsi.png"
+    },
+    {
+      "id": "DA_PandorasItemsIIMinus",
+      "name": "Pandora's Items II",
+      "icon": "/assets/tft/augments/da_pandorasitemsiiminus.png"
+    },
+    {
+      "id": "DA_PandorasItemsIIPlus",
+      "name": "Pandora's Items II+",
+      "icon": "/assets/tft/augments/da_pandorasitemsiiplus.png"
+    },
+    {
+      "id": "DA_PandorasItemsIIPlusPlus",
+      "name": "Pandora's Items II++",
+      "icon": "/assets/tft/augments/da_pandorasitemsiiplusplus.png"
+    },
+    {
+      "id": "DA_PandorasItemsIII",
+      "name": "Pandora's Items III",
+      "icon": "/assets/tft/augments/da_pandorasitemsiii.png"
+    },
+    {
+      "id": "DA_PartialAscension",
+      "name": "Partial Ascension",
+      "icon": "/assets/tft/augments/da_partialascension.png"
+    },
+    {
+      "id": "DA_PatienceIsAVirtue",
+      "name": "Patience Is A Virtue",
+      "icon": "/assets/tft/augments/da_patienceisavirtue.png"
+    },
+    {
+      "id": "DA_PatientStudy",
+      "name": "Patient Study",
+      "icon": "/assets/tft/augments/da_patientstudy.png"
+    },
+    {
+      "id": "DA_19_PentakillCirclet",
+      "name": "Pentakill Circlet",
+      "icon": "/assets/tft/augments/da_19_pentakillcirclet.png"
+    },
+    {
+      "id": "DA_19_PentakillCrown",
+      "name": "Pentakill Crown",
+      "icon": "/assets/tft/augments/da_19_pentakillcrown.png"
+    },
+    {
+      "id": "DA_19_PentakillPrismaticTour",
+      "name": "Pentakill Prismatic Tour",
+      "icon": "/assets/tft/augments/da_19_pentakillprismatictour.png"
+    },
+    {
+      "id": "DA_19_PentakillPrismaticTourPlus",
+      "name": "Pentakill Prismatic Tour+",
+      "icon": "/assets/tft/augments/da_19_pentakillprismatictourplus.png"
+    },
+    {
+      "id": "DA_Pilfer",
+      "name": "Pilfer",
+      "icon": "/assets/tft/augments/da_pilfer.png"
+    },
+    {
+      "id": "DA_Pinata",
+      "name": "Piñata",
+      "icon": "/assets/tft/augments/da_pinata.png"
+    },
+    {
+      "id": "DA_PlotArmor",
+      "name": "Plot Armor",
+      "icon": "/assets/tft/augments/da_plotarmor.png"
+    },
+    {
+      "id": "DA_PortableForge",
+      "name": "Portable Forge",
+      "icon": "/assets/tft/augments/da_portableforge.png"
+    },
+    {
+      "id": "DA_PrismaticDestiny",
+      "name": "Prismatic Destiny",
+      "icon": "/assets/tft/augments/da_prismaticdestiny.png"
+    },
+    {
+      "id": "DA_PrismaticDestinyPlus",
+      "name": "Prismatic Destiny+",
+      "icon": "/assets/tft/augments/da_prismaticdestinyplus.png"
+    },
+    {
+      "id": "DA_PrismaticTicket",
+      "name": "Prismatic Ticket",
+      "icon": "/assets/tft/augments/da_prismaticticket.png"
+    },
+    {
+      "id": "DA_PromisedProtection",
+      "name": "Promised Protection",
+      "icon": "/assets/tft/augments/da_promisedprotection.png"
+    },
+    {
+      "id": "DA_Sett19_HeroAugment",
+      "name": "Punch Line",
+      "icon": "/assets/tft/augments/da_sett19_heroaugment.png"
+    },
+    {
+      "id": "DA_19_PyramidScheme",
+      "name": "Pyramid Scheme",
+      "icon": "/assets/tft/augments/da_19_pyramidscheme.png"
+    },
+    {
+      "id": "DA_QuickStreaks",
+      "name": "Quick Streaks",
+      "icon": "/assets/tft/augments/da_quickstreaks.png"
+    },
+    {
+      "id": "DA_RadiantRascal",
+      "name": "Radiant Rascal",
+      "icon": "/assets/tft/augments/da_radiantrascal.png"
+    },
+    {
+      "id": "DA_RadiantRelic",
+      "name": "Radiant Relics",
+      "icon": "/assets/tft/augments/da_radiantrelic.png"
+    },
+    {
+      "id": "DA_RanduinsOmenAugment",
+      "name": "Randuin's Omen",
+      "icon": "/assets/tft/augments/da_randuinsomenaugment.png"
+    },
+    {
+      "id": "DA_19_RareCollection",
+      "name": "Rare Collection",
+      "icon": "/assets/tft/augments/da_19_rarecollection.png"
+    },
+    {
+      "id": "DA_Recombobulator",
+      "name": "Recombobulator",
+      "icon": "/assets/tft/augments/da_recombobulator.png"
+    },
+    {
+      "id": "DA_19_RenegadeCirclet",
+      "name": "Renegade Circlet",
+      "icon": "/assets/tft/augments/da_19_renegadecirclet.png"
+    },
+    {
+      "id": "DA_19_RenegadeCrown",
+      "name": "Renegade Crown",
+      "icon": "/assets/tft/augments/da_19_renegadecrown.png"
+    },
+    {
+      "id": "DA_Replication",
+      "name": "Replication",
+      "icon": "/assets/tft/augments/da_replication.png"
+    },
+    {
+      "id": "DA_Glitterbomb19_RerollExe",
+      "name": "reroll.exe",
+      "icon": "/assets/tft/augments/da_glitterbomb19_rerollexe.png"
+    },
+    {
+      "id": "DA_ReunionShowI",
+      "name": "Reunion Show",
+      "icon": "/assets/tft/augments/da_reunionshowi.png"
+    },
+    {
+      "id": "DA_ReunionShowII",
+      "name": "Reunion Show II",
+      "icon": "/assets/tft/augments/da_reunionshowii.png"
+    },
+    {
+      "id": "DA_DemonVision19_RockAllNite",
+      "name": "Rock All Nite",
+      "icon": "/assets/tft/augments/da_demonvision19_rockallnite.png"
+    },
+    {
+      "id": "DA_19_DemonVisionCirclet",
+      "name": "Rock Circlet",
+      "icon": "/assets/tft/augments/da_19_demonvisioncirclet.png"
+    },
+    {
+      "id": "DA_19_DemonVisionCrown",
+      "name": "Rock Crown",
+      "icon": "/assets/tft/augments/da_19_demonvisioncrown.png"
+    },
+    {
+      "id": "DA_RollingForDays",
+      "name": "Rolling For Days",
+      "icon": "/assets/tft/augments/da_rollingfordays.png"
+    },
+    {
+      "id": "DA_Royalties",
+      "name": "Royalties",
+      "icon": "/assets/tft/augments/da_royalties.png"
+    },
+    {
+      "id": "DA_KDA19_RunningWild",
+      "name": "Running Wild",
+      "icon": "/assets/tft/augments/da_kda19_runningwild.png"
+    },
+    {
+      "id": "DA_Omelas",
+      "name": "Sacrificial Dummy",
+      "icon": "/assets/tft/augments/da_omelas.png"
+    },
+    {
+      "id": "DA_SalvageBin",
+      "name": "Salvage Bin",
+      "icon": "/assets/tft/augments/da_salvagebin.png"
+    },
+    {
+      "id": "DA_SalvageBinPlus",
+      "name": "Salvage Bin+",
+      "icon": "/assets/tft/augments/da_salvagebinplus.png"
+    },
+    {
+      "id": "DA_SeraphimsStaff",
+      "name": "Seraphim's Staff",
+      "icon": "/assets/tft/augments/da_seraphimsstaff.png"
+    },
+    {
+      "id": "DA_ShimmerscaleEssence",
+      "name": "Shimmerscale Essence",
+      "icon": "/assets/tft/augments/da_shimmerscaleessence.png"
+    },
+    {
+      "id": "DA_ShoppingSpree",
+      "name": "Shopping Spree",
+      "icon": "/assets/tft/augments/da_shoppingspree.png"
+    },
+    {
+      "id": "DA_SilverDestiny",
+      "name": "Silver Destiny",
+      "icon": "/assets/tft/augments/da_silverdestiny.png"
+    },
+    {
+      "id": "DA_SilverDestinyPlus",
+      "name": "Silver Destiny+",
+      "icon": "/assets/tft/augments/da_silverdestinyplus.png"
+    },
+    {
+      "id": "DA_SilverDestinyPlusPlus",
+      "name": "Silver Destiny++",
+      "icon": "/assets/tft/augments/da_silverdestinyplusplus.png"
+    },
+    {
+      "id": "DA_SilverSpoon",
+      "name": "Silver Spoon",
+      "icon": "/assets/tft/augments/da_silverspoon.png"
+    },
+    {
+      "id": "DA_Slammin",
+      "name": "Slammin'",
+      "icon": "/assets/tft/augments/da_slammin.png"
+    },
+    {
+      "id": "DA_SlamminPlus",
+      "name": "Slammin'+",
+      "icon": "/assets/tft/augments/da_slamminplus.png"
+    },
+    {
+      "id": "DA_19_MosherCirclet",
+      "name": "Slayer Circlet",
+      "icon": "/assets/tft/augments/da_19_moshercirclet.png"
+    },
+    {
+      "id": "DA_19_MosherCrown",
+      "name": "Slayer Crown",
+      "icon": "/assets/tft/augments/da_19_moshercrown.png"
+    },
+    {
+      "id": "DA_SliceOfLife",
+      "name": "Slice of Life",
+      "icon": "/assets/tft/augments/da_sliceoflife.png"
+    },
+    {
+      "id": "DA_SlightlyMagicRoll",
+      "name": "Slightly Magic Roll",
+      "icon": "/assets/tft/augments/da_slightlymagicroll.png"
+    },
+    {
+      "id": "DA_SmallGrabBag",
+      "name": "Small Grab Bag",
+      "icon": "/assets/tft/augments/da_smallgrabbag.png"
+    },
+    {
+      "id": "DA_Augment19_Heartsteel_SmallSquad",
+      "name": "Small Squad",
+      "icon": "/assets/tft/augments/da_augment19_heartsteel_smallsquad.png"
+    },
+    {
+      "id": "DA_SoloLeveling",
+      "name": "Solo Leveling",
+      "icon": "/assets/tft/augments/da_sololeveling.png"
+    },
+    {
+      "id": "DA_SoloPlate",
+      "name": "Solo Plate",
+      "icon": "/assets/tft/augments/da_soloplate.png"
+    },
+    {
+      "id": "DA_SoulAwakening",
+      "name": "Soul Awakening",
+      "icon": "/assets/tft/augments/da_soulawakening.png"
+    },
+    {
+      "id": "DA_SpeedyDoubleKill",
+      "name": "Speedy Double Kill",
+      "icon": "/assets/tft/augments/da_speedydoublekill.png"
+    },
+    {
+      "id": "DA_SpiritOfRedemption",
+      "name": "Spirit Of Redemption",
+      "icon": "/assets/tft/augments/da_spiritofredemption.png"
+    },
+    {
+      "id": "DA_SpreadingRoots",
+      "name": "Spreading Roots",
+      "icon": "/assets/tft/augments/da_spreadingroots.png"
+    },
+    {
+      "id": "DA_SpreadingRootsPlus",
+      "name": "Spreading Roots+",
+      "icon": "/assets/tft/augments/da_spreadingrootsplus.png"
+    },
+    {
+      "id": "DA_StaffSmith1",
+      "name": "Staffsmith",
+      "icon": "/assets/tft/augments/da_staffsmith1.png"
+    },
+    {
+      "id": "DA_Staffsmith",
+      "name": "Staffsmith II",
+      "icon": "/assets/tft/augments/da_staffsmith.png"
+    },
+    {
+      "id": "DA_Augment19_Manager_StakeholderMeeting",
+      "name": "Stakeholder Management",
+      "icon": "/assets/tft/augments/da_augment19_manager_stakeholdermeeting.png"
+    },
+    {
+      "id": "DA_Augment19_Manager_StakeholderMeetingLate",
+      "name": "Stakeholder Management+",
+      "icon": "/assets/tft/augments/da_augment19_manager_stakeholdermeetinglate.png"
+    },
+    {
+      "id": "DA_StarOfTheShow",
+      "name": "Star of the Show",
+      "icon": "/assets/tft/augments/da_staroftheshow.png"
+    },
+    {
+      "id": "DA_KDA19_StarPower",
+      "name": "Star Power",
+      "icon": "/assets/tft/augments/da_kda19_starpower.png"
+    },
+    {
+      "id": "DA_StatsOnStats",
+      "name": "Stats On Stats",
+      "icon": "/assets/tft/augments/da_statsonstats.png"
+    },
+    {
+      "id": "DA_StatsOnStatsII",
+      "name": "Stats On Stats II",
+      "icon": "/assets/tft/augments/da_statsonstatsii.png"
+    },
+    {
+      "id": "DA_DangerousDuet",
+      "name": "Strange Duet",
+      "icon": "/assets/tft/augments/da_dangerousduet.png"
+    },
+    {
+      "id": "DA_DangerousDuetII",
+      "name": "Strange Duet II",
+      "icon": "/assets/tft/augments/da_dangerousduetii.png"
+    },
+    {
+      "id": "DA_DangerousDuetIII",
+      "name": "Strange Duet III",
+      "icon": "/assets/tft/augments/da_dangerousduetiii.png"
+    },
+    {
+      "id": "DA_SubmitToThePit",
+      "name": "Submit to the Pit",
+      "icon": "/assets/tft/augments/da_submittothepit.png"
+    },
+    {
+      "id": "DA_SweetTreats",
+      "name": "Sweet Treats",
+      "icon": "/assets/tft/augments/da_sweettreats.png"
+    },
+    {
+      "id": "DA_19_SwiftstrikerCirclet",
+      "name": "Swiftstriker Circlet",
+      "icon": "/assets/tft/augments/da_19_swiftstrikercirclet.png"
+    },
+    {
+      "id": "DA_19_SwiftstrikerCrown",
+      "name": "Swiftstriker Crown",
+      "icon": "/assets/tft/augments/da_19_swiftstrikercrown.png"
+    },
+    {
+      "id": "DA_SwordOverflow",
+      "name": "Sword Overflow",
+      "icon": "/assets/tft/augments/da_swordoverflow.png"
+    },
+    {
+      "id": "DA_SwordSmith1",
+      "name": "Swordsmith",
+      "icon": "/assets/tft/augments/da_swordsmith1.png"
+    },
+    {
+      "id": "DA_Swordsmith",
+      "name": "Swordsmith II",
+      "icon": "/assets/tft/augments/da_swordsmith.png"
+    },
+    {
+      "id": "DA_TacticiansKitchen",
+      "name": "Tactician's Kitchen",
+      "icon": "/assets/tft/augments/da_tacticianskitchen.png"
+    },
+    {
+      "id": "DA_TankApprentice",
+      "name": "Tank Apprentice",
+      "icon": "/assets/tft/augments/da_tankapprentice.png"
+    },
+    {
+      "id": "DA_TeamBuilding",
+      "name": "Team Building",
+      "icon": "/assets/tft/augments/da_teambuilding.png"
+    },
+    {
+      "id": "DA_TheDrop",
+      "name": "The Drop",
+      "icon": "/assets/tft/augments/da_thedrop.png"
+    },
+    {
+      "id": "DA_TheDropGold",
+      "name": "The Drop II",
+      "icon": "/assets/tft/augments/da_thedropgold.png"
+    },
+    {
+      "id": "DA_TheGoldenDragon",
+      "name": "The Golden Dragon",
+      "icon": "/assets/tft/augments/da_thegoldendragon.png"
+    },
+    {
+      "id": "DA_GoldenEgg",
+      "name": "The Golden Egg",
+      "icon": "/assets/tft/augments/da_goldenegg.png"
+    },
+    {
+      "id": "DA_Heavenscale19_TheImmortalJourney",
+      "name": "The Immortal Journey",
+      "icon": "/assets/tft/augments/da_heavenscale19_theimmortaljourney.png"
+    },
+    {
+      "id": "DA_TheTower",
+      "name": "The Tower",
+      "icon": "/assets/tft/augments/da_thetower.png"
+    },
+    {
+      "id": "DA_TheTraitTree",
+      "name": "The Trait Tree",
+      "icon": "/assets/tft/augments/da_thetraittree.png"
+    },
+    {
+      "id": "DA_TheTraitTreePlus",
+      "name": "The Trait Tree+",
+      "icon": "/assets/tft/augments/da_thetraittreeplus.png"
+    },
+    {
+      "id": "DA_ThreeStepsAhead",
+      "name": "Three Steps Ahead",
+      "icon": "/assets/tft/augments/da_threestepsahead.png"
+    },
+    {
+      "id": "DA_Annie19_HeroAugment",
+      "name": "Tibbers! I Can't See the Stage",
+      "icon": "/assets/tft/augments/da_annie19_heroaugment.png"
+    },
+    {
+      "id": "DA_TimeSkip",
+      "name": "Time Skip",
+      "icon": "/assets/tft/augments/da_timeskip.png"
+    },
+    {
+      "id": "DA_TonsOfStatsI",
+      "name": "Tons of Stats!",
+      "icon": "/assets/tft/augments/da_tonsofstatsi.png"
+    },
+    {
+      "id": "DA_TradeSector",
+      "name": "Trade Sector",
+      "icon": "/assets/tft/augments/da_tradesector.png"
+    },
+    {
+      "id": "DA_TradeSectorPlus",
+      "name": "Trade Sector+",
+      "icon": "/assets/tft/augments/da_tradesectorplus.png"
+    },
+    {
+      "id": "DA_TraitLadder",
+      "name": "Trait Ladder",
+      "icon": "/assets/tft/augments/da_traitladder.png"
+    },
+    {
+      "id": "DA_19_TrueDamageCirclet",
+      "name": "True Damage Circlet",
+      "icon": "/assets/tft/augments/da_19_truedamagecirclet.png"
+    },
+    {
+      "id": "DA_19_TrueDamageCrown",
+      "name": "True Damage Crown",
+      "icon": "/assets/tft/augments/da_19_truedamagecrown.png"
+    },
+    {
+      "id": "DA_19_TrueDamagePrismaticTour",
+      "name": "True Damage Prismatic Tour",
+      "icon": "/assets/tft/augments/da_19_truedamageprismatictour.png"
+    },
+    {
+      "id": "DA_TwinGuardians",
+      "name": "Twin Guardians",
+      "icon": "/assets/tft/augments/da_twinguardians.png"
+    },
+    {
+      "id": "DA_URF",
+      "name": "U.R.F",
+      "icon": "/assets/tft/augments/da_urf.png"
+    },
+    {
+      "id": "DA_Oceansong19_EconAugment",
+      "name": "Unearthed Treasure",
+      "icon": "/assets/tft/augments/da_oceansong19_econaugment.png"
+    },
+    {
+      "id": "DA_UpwardMobility",
+      "name": "Upward Mobility",
+      "icon": "/assets/tft/augments/da_upwardmobility.png"
+    },
+    {
+      "id": "DA_UrfsGrabBag",
+      "name": "Urf's Grab Bag",
+      "icon": "/assets/tft/augments/da_urfsgrabbag.png"
+    },
+    {
+      "id": "DA_VerticalityI",
+      "name": "Verticality",
+      "icon": "/assets/tft/augments/da_verticalityi.png"
+    },
+    {
+      "id": "DA_VerticalityII",
+      "name": "Verticality II",
+      "icon": "/assets/tft/augments/da_verticalityii.png"
+    },
+    {
+      "id": "DA_VerticalityIII",
+      "name": "Verticality III",
+      "icon": "/assets/tft/augments/da_verticalityiii.png"
+    },
+    {
+      "id": "DA_WandOverflow",
+      "name": "Wand Overflow",
+      "icon": "/assets/tft/augments/da_wandoverflow.png"
+    },
+    {
+      "id": "DA_Warpath",
+      "name": "Warpath",
+      "icon": "/assets/tft/augments/da_warpath.png"
+    },
+    {
+      "id": "DA_WeStickTogether",
+      "name": "We Stick Together",
+      "icon": "/assets/tft/augments/da_westicktogether.png"
+    },
+    {
+      "id": "DA_18_WeightTheWorth",
+      "name": "Weight The Worth",
+      "icon": "/assets/tft/augments/da_18_weighttheworth.png"
+    },
+    {
+      "id": "DA_WorldTour",
+      "name": "World Tour",
+      "icon": "/assets/tft/augments/da_worldtour.png"
+    },
+    {
+      "id": "DA_WorththeWait",
+      "name": "Worth the Wait",
+      "icon": "/assets/tft/augments/da_worththewait.png"
+    },
+    {
+      "id": "DA_WorththeWaitII",
+      "name": "Worth the Wait II",
+      "icon": "/assets/tft/augments/da_worththewaitii.png"
+    },
+    {
+      "id": "DA_WovenMagic",
+      "name": "Woven Magic",
+      "icon": "/assets/tft/augments/da_wovenmagic.png"
+    },
+    {
+      "id": "DA_YoungAndWildAndFree",
+      "name": "Young and Wild and Free",
+      "icon": "/assets/tft/augments/da_youngandwildandfree.png"
+    },
+    {
+      "id": "DA_ZekesHeraldAugment",
+      "name": "Zeke's Herald",
+      "icon": "/assets/tft/augments/da_zekesheraldaugment.png"
+    },
+    {
+      "id": "DA_ZZRotAugment",
+      "name": "Zz'Rot Portal",
+      "icon": "/assets/tft/augments/da_zzrotaugment.png"
+    }
+  ],
+  "traits": [
+    {
+      "id": "DA_MissFortune19_UniqueTrait",
+      "name": "8-Bit",
+      "icon": "/assets/tft/traits/da_missfortune19_uniquetrait.png"
+    },
+    {
+      "id": "DA_Arcanist19",
+      "name": "Arcanist",
+      "icon": "/assets/tft/traits/da_arcanist19.png"
+    },
+    {
+      "id": "DA_OceanSong19",
+      "name": "Beach Pop",
+      "icon": "/assets/tft/traits/da_oceansong19.png"
+    },
+    {
+      "id": "DA_Rell19_UniqueTrait",
+      "name": "Beat Master",
+      "icon": "/assets/tft/traits/da_rell19_uniquetrait.png"
+    },
+    {
+      "id": "DA_Bodyguard19",
+      "name": "Bodyguard",
+      "icon": "/assets/tft/traits/da_bodyguard19.png"
+    },
+    {
+      "id": "DA_Rakan19_UniqueTrait",
+      "name": "Boy Band",
+      "icon": "/assets/tft/traits/da_rakan19_uniquetrait.png"
+    },
+    {
+      "id": "DA_Choreographer19",
+      "name": "Choreographer",
+      "icon": "/assets/tft/traits/da_choreographer19.png"
+    },
+    {
+      "id": "DA_Virtuosos19",
+      "name": "Classical",
+      "icon": "/assets/tft/traits/da_virtuosos19.png"
+    },
+    {
+      "id": "DA_Collab19",
+      "name": "Collab",
+      "icon": "/assets/tft/traits/da_collab19.png"
+    },
+    {
+      "id": "DA_Malzahar19_UniqueTrait",
+      "name": "Composer",
+      "icon": "/assets/tft/traits/da_malzahar19_uniquetrait.png"
+    },
+    {
+      "id": "DA_Alistar19_UniqueTrait",
+      "name": "Country",
+      "icon": "/assets/tft/traits/da_alistar19_uniquetrait.png"
+    },
+    {
+      "id": "DA_Nunu19_UniqueTrait",
+      "name": "Disco",
+      "icon": "/assets/tft/traits/da_nunu19_uniquetrait.png"
+    },
+    {
+      "id": "DA_EDM19",
+      "name": "EDM",
+      "icon": "/assets/tft/traits/da_edm19.png"
+    },
+    {
+      "id": "DA_Amumu19_UniqueTrait",
+      "name": "Emo",
+      "icon": "/assets/tft/traits/da_amumu19_uniquetrait.png"
+    },
+    {
+      "id": "DA_Encore19",
+      "name": "Encore",
+      "icon": "/assets/tft/traits/da_encore19.png"
+    },
+    {
+      "id": "DA_Akali_TrueDamage19_UniqueTrait",
+      "name": "Freestyle",
+      "icon": "/assets/tft/traits/da_akali_truedamage19_uniquetrait.png"
+    },
+    {
+      "id": "DA_Frontman19",
+      "name": "Frontman",
+      "icon": "/assets/tft/traits/da_frontman19.png"
+    },
+    {
+      "id": "DA_Zeri19_UniqueTrait",
+      "name": "Goth",
+      "icon": "/assets/tft/traits/da_zeri19_uniquetrait.png"
+    },
+    {
+      "id": "DA_Heavenscale19",
+      "name": "Gu Feng",
+      "icon": "/assets/tft/traits/da_heavenscale19.png"
+    },
+    {
+      "id": "DA_Heartsteel19",
+      "name": "Heartsteel",
+      "icon": "/assets/tft/traits/da_heartsteel19.png"
+    },
+    {
+      "id": "DA_Hitmaker19",
+      "name": "Hitmaker",
+      "icon": "/assets/tft/traits/da_hitmaker19.png"
+    },
+    {
+      "id": "DA_Teemo19_UniqueTrait",
+      "name": "Hype Man",
+      "icon": "/assets/tft/traits/da_teemo19_uniquetrait.png"
+    },
+    {
+      "id": "DA_GlitterBomb19",
+      "name": "Hyperpop",
+      "icon": "/assets/tft/traits/da_glitterbomb19.png"
+    },
+    {
+      "id": "DA_Illbeats19",
+      "name": "Illbeats",
+      "icon": "/assets/tft/traits/da_illbeats19.png"
+    },
+    {
+      "id": "DA_Seraphine19_IndieTrait",
+      "name": "Indie",
+      "icon": "/assets/tft/traits/da_seraphine19_indietrait.png"
+    },
+    {
+      "id": "DA_IonicSpark19",
+      "name": "Ionic Spark",
+      "icon": "/assets/tft/traits/da_ionicspark19.png"
+    },
+    {
+      "id": "DA_Jazz19",
+      "name": "Jazz",
+      "icon": "/assets/tft/traits/da_jazz19.png"
+    },
+    {
+      "id": "DA_Juggernaut19",
+      "name": "Juggernaut",
+      "icon": "/assets/tft/traits/da_juggernaut19.png"
+    },
+    {
+      "id": "DA_KDA19",
+      "name": "K/DA",
+      "icon": "/assets/tft/traits/da_kda19.png"
+    },
+    {
+      "id": "DA_Manager19",
+      "name": "Manager",
+      "icon": "/assets/tft/traits/da_manager19.png"
+    },
+    {
+      "id": "DA_Nidalee19_UniqueTrait",
+      "name": "Mariachi",
+      "icon": "/assets/tft/traits/da_nidalee19_uniquetrait.png"
+    },
+    {
+      "id": "DA_Gwen19_UniqueTrait",
+      "name": "Melodic Heart",
+      "icon": "/assets/tft/traits/da_gwen19_uniquetrait.png"
+    },
+    {
+      "id": "DA_MysticInstrument19",
+      "name": "Mystical Instrument",
+      "icon": "/assets/tft/traits/da_mysticinstrument19.png"
+    },
+    {
+      "id": "DA_BaronNashor19_UniqueTrait",
+      "name": "One Monster Band",
+      "icon": "/assets/tft/traits/da_baronnashor19_uniquetrait.png"
+    },
+    {
+      "id": "DA_Pentakill19",
+      "name": "Pentakill",
+      "icon": "/assets/tft/traits/da_pentakill19.png"
+    },
+    {
+      "id": "DA_Prodigy19",
+      "name": "Prodigy",
+      "icon": "/assets/tft/traits/da_prodigy19.png"
+    },
+    {
+      "id": "DA_Sona19_UniqueTrait",
+      "name": "Producer",
+      "icon": "/assets/tft/traits/da_sona19_uniquetrait.png"
+    },
+    {
+      "id": "DA_RnB19",
+      "name": "R&B",
+      "icon": "/assets/tft/traits/da_rnb19.png"
+    },
+    {
+      "id": "DA_DrMundo19_UniqueTrait",
+      "name": "Record Mogul",
+      "icon": "/assets/tft/traits/da_drmundo19_uniquetrait.png"
+    },
+    {
+      "id": "DA_Renegade19",
+      "name": "Renegade",
+      "icon": "/assets/tft/traits/da_renegade19.png"
+    },
+    {
+      "id": "DA_Seraphine19_RisingStarTrait",
+      "name": "Rising Star",
+      "icon": "/assets/tft/traits/da_seraphine19_risingstartrait.png"
+    },
+    {
+      "id": "DA_DemonVision19",
+      "name": "Rock",
+      "icon": "/assets/tft/traits/da_demonvision19.png"
+    },
+    {
+      "id": "DA_Mosher19",
+      "name": "Slayer",
+      "icon": "/assets/tft/traits/da_mosher19.png"
+    },
+    {
+      "id": "DA_Seraphine19_SuperstarTrait",
+      "name": "Superstar",
+      "icon": "/assets/tft/traits/da_seraphine19_superstartrait.png"
+    },
+    {
+      "id": "DA_Swiftstriker19",
+      "name": "Swiftstriker",
+      "icon": "/assets/tft/traits/da_swiftstriker19.png"
+    },
+    {
+      "id": "DA_Garen19_UniqueTrait",
+      "name": "Synthwave",
+      "icon": "/assets/tft/traits/da_garen19_uniquetrait.png"
+    },
+    {
+      "id": "DA_TwistedFate19_UniqueTrait",
+      "name": "Tango",
+      "icon": "/assets/tft/traits/da_twistedfate19_uniquetrait.png"
+    },
+    {
+      "id": "DA_Trickshot19",
+      "name": "Trickshot",
+      "icon": "/assets/tft/traits/da_trickshot19.png"
+    },
+    {
+      "id": "DA_TrueDamage19",
+      "name": "True Damage",
+      "icon": "/assets/tft/traits/da_truedamage19.png"
+    },
+    {
+      "id": "DA_Janna19_UniqueTrait",
+      "name": "Windblessed",
+      "icon": "/assets/tft/traits/da_janna19_uniquetrait.png"
+    }
+  ]
+}

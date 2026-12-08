@@ -17,6 +17,8 @@ interface EditorState {
   /** Adds the object on top of the stack and selects it. */
   addObject: (object: CanvasObject) => void
   updateGeometry: (patches: GeometryPatch[]) => void
+  /** Replaces one object with the updater's result (for type-specific prop edits). */
+  updateObject: (id: string, updater: (object: CanvasObject) => CanvasObject) => void
   removeObjects: (ids: string[]) => void
   setSelection: (ids: string[]) => void
   /** Click/press selection: shift toggles, a plain press on an unselected object selects only it. */
@@ -43,6 +45,9 @@ export const useEditorStore = create<EditorState>()((set) => ({
         }),
       }
     }),
+
+  updateObject: (id, updater) =>
+    set((s) => ({ objects: s.objects.map((o) => (o.id === id ? updater(o) : o)) })),
 
   removeObjects: (ids) =>
     set((s) => {

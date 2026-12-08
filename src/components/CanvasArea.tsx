@@ -1,7 +1,10 @@
-import { useEffect, useRef } from 'react'
+import { useEffect, useRef, type DragEvent } from 'react'
 import EditorStage from '../canvas/EditorStage.tsx'
 import { useViewStore } from '../store/viewStore.ts'
 import { useCanvasShortcuts } from '../lib/useCanvasShortcuts.ts'
+import { ASSET_MIME, readAssetPayload } from '../lib/assetDrag.ts'
+import { addAsset } from '../lib/addObjects.ts'
+import { getStage } from '../lib/stageRef.ts'
 import ZoomControls from './ZoomControls.tsx'
 
 export default function CanvasArea() {
@@ -20,8 +23,25 @@ export default function CanvasArea() {
     return () => observer.disconnect()
   }, [])
 
+  const onDragOver = (e: DragEvent) => {
+    if (!e.dataTransfer.types.includes(ASSET_MIME)) return
+    e.preventDefault()
+    e.dataTransfer.dropEffect = 'copy'
+  }
+
+  // Drop a library asset centered under the cursor, in artboard coordinates.
+  const onDrop = (e: DragEvent) => {
+    const payload = readAssetPayload(e.dataTransfer)
+    const stage = getStage()
+    if (!payload || !stage) return
+    e.preventDefault()
+    stage.setPointersPositions(e.nativeEvent)
+    const point = stage.getRelativePointerPosition()
+    if (point) addAsset(payload.kind, payload.id, point)
+  }
+
   return (
-    <main className="relative min-w-0 flex-1 overflow-hidden bg-neutral-600">
+    <main className="relative min-w-0 flex-1 overflow-hidden bg-neutral-600" onDragOver={onDragOver} onDrop={onDrop}>
       <div ref={containerRef} className="absolute inset-0">
         <EditorStage />
       </div>

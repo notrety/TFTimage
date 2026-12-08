@@ -1,6 +1,7 @@
 import { useEditorStore } from '../store/editorStore.ts'
 import type { Geometry } from '../types/canvas.ts'
 import NumberField from './NumberField.tsx'
+import ChampionProperties from './ChampionProperties.tsx'
 
 const heading = 'mb-2 text-xs font-semibold tracking-wide text-neutral-400 uppercase'
 
@@ -30,7 +31,10 @@ export default function PropertiesPanel() {
 
       {single && (
         <div className="space-y-2">
-          <p className="text-sm text-neutral-300 capitalize">{single.type}</p>
+          <p className="text-sm text-neutral-200">
+            {single.props.asset?.name ?? 'Image'}
+            {single.props.asset && <span className="ml-1 text-xs text-neutral-500 capitalize">{single.props.asset.kind}</span>}
+          </p>
           <div className="grid grid-cols-2 gap-2">
             <NumberField label="X" value={single.x} onCommit={(x) => set({ x })} />
             <NumberField label="Y" value={single.y} onCommit={(y) => set({ y })} />
@@ -38,6 +42,7 @@ export default function PropertiesPanel() {
             <NumberField label="H" value={single.height} onCommit={(height) => set({ height: Math.max(1, height) })} />
             <NumberField label="R°" value={single.rotation} onCommit={(rotation) => set({ rotation })} />
           </div>
+          {single.type === 'champion' && <ChampionProperties object={single} />}
         </div>
       )}
 
